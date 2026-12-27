@@ -1,5 +1,5 @@
 // Keep anchor navigation native while giving keyboard activation a visible press.
-for (const link of document.querySelectorAll('nav a, .button')) {
+for (const link of document.querySelectorAll('nav a, .button, .card')) {
   link.addEventListener('keydown', event => {
     if (event.key === 'Enter') link.classList.add('pressed');
   });
@@ -14,7 +14,7 @@ function moveToSection(event) {
   if (!section) return;
   event.preventDefault();
   const start = scrollY;
-  const end = Math.min(document.documentElement.scrollHeight - innerHeight,
+  const end = Math.min(Math.max(0, document.documentElement.scrollHeight - innerHeight),
     Math.max(0, section.getBoundingClientRect().top + start - 24));
   if (location.hash !== link.hash) history.pushState(null, '', link.hash);
   section.tabIndex = -1;
