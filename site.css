@@ -59,7 +59,6 @@ body::before {
 .bar { justify-content: space-between; padding-block: 16px; border-bottom: 1px solid var(--line) }
 a { color: inherit; text-decoration: none }
 .brand { gap: 12px; font-size: 19px; font-weight: 600 }
-.brand span { display: grid; place-items: center; width: 36px; height: 36px; background: var(--accent); color: #262626; border-radius: 12px; font: italic 28px/1 var(--serif) }
 nav { gap: 8px; width: 320px }
 nav a, .button { border-radius: 18px; text-align: center; flex: 1 1 0; padding: 12px 4px; font-size: 14px; min-height: 48px; transition: flex-grow 220ms var(--spring), border-radius 240ms var(--spring), background-color 200ms, transform 220ms var(--spring) }
 nav a { color: var(--muted); display: flex; align-items: center; justify-content: center; gap: 7px; white-space: nowrap; min-width: 0 }
@@ -67,10 +66,25 @@ nav a:hover, .button:hover { background-color: #393939; color: white }
 .actions :is(:active,.pressed), nav :is(:active,.pressed) { flex-grow: 1.3; border-radius: var(--interactive-radius); transform: scale(.97) }
 main { display: grid; grid-template-columns: minmax(0, 280px) minmax(0, 1fr); gap: 36px; padding-block: 32px }
 #profile { padding-top: 8px; min-width: 0 }
-.avatar { display: block; border-radius: 28px; border: 1px solid #505050 }
+.avatar { display: block; border-radius: 28px; border: 1px solid #505050; object-fit: cover; transition: border-radius 280ms var(--spring), transform 280ms var(--spring), filter 220ms ease }
+@media (hover: hover) { .avatar:hover { border-radius: 22px; filter: brightness(1.08) } }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) { .avatar:hover { transform: translateY(-2px) } }
 h1,h2,h3,p { margin: 0 }
 h1,h2,h3 { font-family: var(--serif); font-weight: 400 }
 h1 { margin-top: 20px; font-size: clamp(52px,5vw,64px); line-height: 1.06; letter-spacing: -.045em }
+.brand-caption { display: grid; align-items: center; width: 92px; min-height: 36px; font-size: 17px; line-height: 1.2 }
+.brand-caption > span { grid-area: 1 / 1; transition: opacity 240ms ease, transform 360ms var(--spring) }
+.caption-avatar, .caption-projects { opacity: 0; transform: translateY(8px) scale(.96); pointer-events: none }
+.caption-avatar img { display: block; object-fit: cover; border-radius: 10px }
+@media (hover: hover) {
+  body:has(.avatar:hover, #projects:hover, nav a[href="#projects"]:hover) .caption-description { opacity: 0; transform: translateY(-8px) scale(.98) }
+  body:has(.avatar:hover) .caption-avatar,
+  body:has(#projects:hover, nav a[href="#projects"]:hover) .caption-projects { opacity: 1; transform: none }
+}
+body:has(#projects:focus-within, nav a[href="#projects"]:focus-visible) .caption-description { opacity: 0; transform: translateY(-8px) scale(.98) }
+body:has(#projects:focus-within, nav a[href="#projects"]:focus-visible) .caption-projects { opacity: 1; transform: none }
+@media (hover: hover) { body:has(.avatar:hover) .caption-projects { opacity: 0; transform: translateY(8px) scale(.96) } }
+@media (prefers-reduced-motion: reduce) { .brand-caption > span { transform: none !important } }
 .bio { margin-top: 12px; max-width: 34ch; color: var(--muted); font-size: 18px; line-height: 1.6 }
 .actions { margin-top: 28px; width: min(100%,280px); gap: 8px }
 .button { background: var(--surface); justify-content: center; gap: 7px; font-weight: 600; white-space: nowrap; min-width: 0; box-shadow: 0 1px 2px #0005, 0 3px 8px #0004, inset 0 1px 0 #ffffff0d }
@@ -91,7 +105,7 @@ h3 { font-size: clamp(22px,1.8vw,25px); line-height: 1.2 }
 @media (hover: hover) {
   .card:hover { border-radius: var(--interactive-radius); transform: translateY(-3px); background: #2b2b2b; box-shadow: 0 2px 4px #0003,0 8px 20px #0005 }
   .card:hover .repo-mark { border-radius: 14px; transform: scale(1.08); background: #404040 }
-  .card:hover > img { filter: grayscale(1) brightness(1.09) }
+  .card:hover > img { filter: grayscale(.25) brightness(1.16) }
 }
 .card:active, .card.pressed { border-radius: var(--interactive-radius); transform: scale(.985) }
 .card:active .repo-mark, .card.pressed .repo-mark { transform: scale(.9); border-radius: 10px }
@@ -104,6 +118,9 @@ section, footer { scroll-margin-block: 24px }
 .card { min-width: 0 }
 .details > div { min-width: 0; overflow-wrap: anywhere }
 .tall { grid-column: 2; grid-row: 1 / span 2; display: flex; flex-direction: column }
+.wide { grid-column: 1 / -1; display: flex; align-items: stretch }
+.wide > img { width: clamp(180px, 30%, 240px); height: auto; aspect-ratio: 4 / 3; object-fit: cover; flex-shrink: 0 }
+.wide .details { flex: 1; min-width: 0 }
 .dev-details { align-items: flex-start; padding-top: 24px }
 .dev-features {
   margin: 0 16px 16px;
@@ -154,7 +171,8 @@ kbd { font: 600 12px/1.5 Manrope, sans-serif; padding: 3px 8px; border: 1px soli
   .card { animation-delay: 850ms }
   .card:nth-child(2) { animation-delay: 920ms }
   .card:nth-child(3) { animation-delay: 990ms }
-  footer { animation-delay: 1060ms }
+  .card:nth-child(4) { animation-delay: 1060ms }
+  footer { animation-delay: 1130ms }
   .brand:focus-visible, nav:focus-within, #profile:focus-within > *,
   #projects:focus-within, #projects:focus-within #works,
   #projects:focus-within .card, footer:focus { animation: none }
@@ -166,6 +184,8 @@ kbd { font: 600 12px/1.5 Manrope, sans-serif; padding: 3px 8px; border: 1px soli
 @media (max-width: 960px) {
   .project-grid { grid-template-columns: minmax(0, 1fr) }
   .tall { grid-column: auto; grid-row: auto }
+  .wide { grid-column: auto; display: block }
+  .wide > img { width: 100%; height: auto; aspect-ratio: 4 / 3 }
   .dev-features { flex: initial }
 }
 @media (max-width: 880px) { :root { --gutter: 28px } main { grid-template-columns: minmax(0, 240px) minmax(0,1fr); gap: 24px } #projects { padding-left: 20px } .bio { font-size: 16px } }
@@ -180,8 +200,12 @@ kbd { font: 600 12px/1.5 Manrope, sans-serif; padding: 3px 8px; border: 1px soli
   #projects { border-left: 0; border-top: 1px solid var(--line); padding: 24px 0 0 }
   .avatar { width: 80px; height: 80px }
   h1 { font-size: 44px; margin-top: 16px }
+  .bio { margin-top: 12px }
+  .brand { gap: 8px }
+  .brand-caption { width: 82px; font-size: 15px }
   .actions { margin-top: 24px }
   .card > img { height: 136px }
+  .card.wide > img { height: auto }
   h2 { font-size: 28px }
   footer { align-items: center; justify-content: center }
 }

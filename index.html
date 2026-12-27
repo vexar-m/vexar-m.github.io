@@ -11,7 +11,13 @@
 </head>
 <body>
   <header class="bar">
-    <a class="brand" href="#profile" aria-label="vexar — к профилю"><span aria-hidden="true">v.</span> vexar</a>
+    <a class="brand" href="#profile" aria-label="К описанию">
+      <span class="brand-caption" aria-hidden="true">
+        <span class="caption-description">Описание</span>
+        <span class="caption-avatar"><img src="assets/vexar-avatar.webp" width="32" height="32" alt=""></span>
+        <span class="caption-projects">Проекты</span>
+      </span>
+    </a>
     <nav aria-label="Навигация">
       <a href="#projects">Проекты</a>
       <a class="social-nav" href="https://github.com/vexar-m"><img class="brand-icon" src="github.svg" width="20" height="20" alt=""><span>GitHub</span></a>
@@ -20,7 +26,7 @@
   </header>
   <main>
     <section id="profile" aria-labelledby="name">
-      <img class="avatar" src="avatar.svg" width="100" height="100" alt="">
+      <img class="avatar" src="assets/vexar-avatar.webp" width="100" height="100" alt="Аватар vexar на GitHub">
       <h1 id="name">vexar</h1>
       <p class="bio">Вайбкод, не всё сам. Люблю играть. Люблю заниматься ничем неделаньем.</p>
       <div class="actions">
@@ -41,7 +47,7 @@
       </a>
       <a class="card tall" href="https://github.com/vexar-m/oneshot-devtools-mod">
         <div class="details dev-details">
-          <div><h3 lang="en">OneShot DevTools Mod</h3><p>Меню инструментов для тестирования и отладки OneShot.</p></div>
+          <div><h3 lang="en">OneShot DevTools Mod</h3><p>Меню инструментов для тестирования и отладки OneShot.</p><span class="tag assisted">Написан с помощью ИИ</span></div>
           <span class="repo-mark" aria-hidden="true"><img class="brand-icon" src="github.svg" width="20" height="20" alt=""></span>
         </div>
         <div class="dev-features">
@@ -51,6 +57,18 @@
             <li class="feature-group"><img src="symbol-bug_report.svg" width="24" height="24" alt=""><div><span>Хитбоксы и noclip</span><span>Просмотр и запуск событий</span></div></li>
             <li class="feature-group"><img src="symbol-tune.svg" width="24" height="24" alt=""><div><span>Редактор переключателей и переменных</span><span>Ускорение перемещения</span></div></li>
           </ul>
+        </div>
+      </a>
+      <a class="card wide" href="https://t.me/modsoneshot/456">
+        <img src="assets/tripleshot-preview.webp" width="320" height="240" alt="" decoding="async">
+        <div class="details">
+          <div>
+            <h3 lang="en">TripleShot</h3>
+            <p>Шуточный мод OneShot по мотивам обсуждений TwoShot в фандоме.</p>
+            <span class="tag">Windows · Релиз</span>
+            <span class="tag">Без ИИ</span>
+          </div>
+          <span class="repo-mark" aria-hidden="true"><img class="brand-icon telegram-icon" src="telegram.svg" width="20" height="20" alt=""></span>
         </div>
       </a>
       </div>
