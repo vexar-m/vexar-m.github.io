@@ -1,0 +1,5 @@
+node_modules/
+dist/
+oneshot_mods.json
+playwright-report/
+test-results/

@@ -1,0 +1,49 @@
+{
+  "processed": 119,
+  "archive_messages": 302,
+  "archive_image_files": 425,
+  "matched_covers": 114,
+  "unique_images": 113,
+  "missing_images": [
+    121,
+    157,
+    225,
+    436,
+    449
+  ],
+  "duplicate_links": [
+    {
+      "id": 193,
+      "url": "https://modrinth.com/mod/malkmod"
+    },
+    {
+      "id": 335,
+      "url": "https://goobert4000.itch.io/dogversevhs"
+    },
+    {
+      "id": 464,
+      "url": "https://hybrid-analysis.com/sample/6b594c82170ee4b605eb869fe8e2d51cc87e2785aab38d7d350d57657e9a05b9"
+    }
+  ],
+  "repeat_publications": [
+    [
+      303,
+      310
+    ],
+    [
+      282,
+      326
+    ]
+  ],
+  "incomplete_records": 118,
+  "excluded_social_links": 127,
+  "source_records_preserved": true,
+  "records_without_cover": 5,
+  "missing_fields": {
+    "author": 74,
+    "version": 115,
+    "compatibility": 110,
+    "description": 2,
+    "platforms": 20
+  }
+}

@@ -1,0 +1,4684 @@
+[
+  {
+    "id": 20,
+    "title": "OneShot but bad",
+    "category": "fan_game",
+    "description": "Браузерная фан-игра. Установка не требуется.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": null,
+    "platforms": null,
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "FunGames"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://lunarflared.itch.io/oneshot-but-bad"
+      }
+    ],
+    "published_at": "2025-11-29T23:52:52+03:00",
+    "publication_details": "OneShot but bad\n\n❓ Установка не требуется.\n        Запуск прямо из браузера.",
+    "compatibility": null,
+    "images": [
+      "assets/covers/20-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2025-11-29T23:52:52+03:00"
+  },
+  {
+    "id": 21,
+    "title": "OneShot Freeware new Niko sprite",
+    "category": "oneshot_mod",
+    "description": "Самые истоки OneShot...\n\n-Оригинальная версия OneShot была выпущена 30 июня 2014 года в качестве заявки на участие в конкурсе Indie Game Maker Contest 2014.\n-Oneshot 2014 была создана с использованием модифицированной RPG Maker 2003, что привело к дисквалификации.\n-Разработчики всё равно получили предложение от Degica (ныне KOMODO), которое привело к созданию ремейка 2016 года.\n\nCделайте это, если хотите перепройти игру\n\n-Нажмите Windows + R, чтобы открыть диалоговое окно «Выполнить».\n-Введите regedit и нажмите Enter, чтобы открыть редактор реестра.\n-Перейдите в Computer\\HKEY_CURRENT_USER\\Software\\OneShot.\n-Дважды щёлкните по endings.\n-Установите значение 1 или 0.\nГотово!",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": null,
+    "platforms": null,
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "Virustotal",
+        "url": "https://www.virustotal.com/gui/file/fe215e8a4039493edc863102fbee01d9b2793d9f5b686b82871ecb5dfc5d5bcf?nocache=1"
+      },
+      {
+        "type": "security_report",
+        "label": "RPG_RT.exe",
+        "url": "https://www.virustotal.com/gui/file/4a918ada7eb7c4030cf133d2a7dc46a1f61b78c586203dcab92c07683a46e9f2/community"
+      }
+    ],
+    "published_at": "2025-11-30T10:06:48+03:00",
+    "publication_details": "✨OneShot Freeware new Niko sprite\n\n💬 Самые истоки OneShot...\n\n   -Оригинальная версия OneShot была выпущена 30 июня 2014 года в качестве заявки на участие в конкурсе Indie Game Maker Contest 2014.      \n   -Oneshot 2014 была создана с использованием модифицированной RPG Maker 2003, что привело к дисквалификации. \n   -Разработчики всё равно получили предложение от Degica (ныне KOMODO), которое привело к созданию ремейка 2016 года.\n\n❓ Cделайте это, если хотите перепройти игру\n\n\n-Нажмите Windows + R, чтобы открыть диалоговое окно «Выполнить».\n-Введите regedit и нажмите Enter, чтобы открыть редактор реестра.\n-Перейдите в Computer\\HKEY_CURRENT_USER\\Software\\OneShot.\n-Дважды щёлкните по endings.\n-Установите значение 1 или 0.\n Готово!\n\n❓ Установка:\n1. Распакуйте игру, и запустите RPG_RT.exe\n2. Играть!",
+    "compatibility": "OneShot Freeware (2014)",
+    "images": [
+      "assets/covers/21-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2025-11-30T10:06:48+03:00"
+  },
+  {
+    "id": 25,
+    "title": "MacAndCheeseShot 2020 Christmas Special",
+    "category": "fan_game",
+    "description": "С Рождеством! Это короткая фан-игра OneShot, созданная в честь праздника.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "Завершён!",
+    "platforms": "PC, ?Android?",
+    "language": "только английский",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://gamejolt.com/games/macandcheeseshot2020christmas/567415"
+      }
+    ],
+    "published_at": "2025-11-30T17:39:22+03:00",
+    "publication_details": "MacAndCheeseShot 2020 Christmas Special\n\nС Рождеством! Это короткая фан-игра OneShot, созданная в честь праздника.\n\n📊 Информация: \nСтатус: Завершён!\nЯзык: только английский\nПлатформа: PC, ?Android?",
+    "compatibility": null,
+    "images": [
+      "assets/covers/25-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2025-11-30T17:39:22+03:00"
+  },
+  {
+    "id": 27,
+    "title": "OneShot: Aftermath [Project: OXALIS]",
+    "category": "oneshot_mod",
+    "description": "[Project: OXALIS] — это фанатское продолжение сюрреалистичной приключенческой игры-головоломки OneShot. Спустя несколько лет после событий Solstice вы с Нико возвращаетесь в этот мир. Это повлечёт за собой последствия. Хотите продолжить?",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "Отменён/Перенесён",
+    "platforms": "PC",
+    "language": "только английский",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://eternabyte.itch.io/oneshot-aftermath"
+      }
+    ],
+    "published_at": "2025-12-01T18:32:32+03:00",
+    "publication_details": "✨OneShot: Aftermath\n       [Project: OXALIS]\n\n[Project: OXALIS] — это фанатское продолжение сюрреалистичной приключенческой игры-головоломки OneShot. Спустя несколько лет после событий Solstice вы с Нико возвращаетесь в этот мир. Это повлечёт за собой последствия. Хотите продолжить?\n\n📊 Информация: \nСтатус: Отменён/Перенесён\nЯзык: только английский\nПлатформа: PC\n\n📌 Текущее состояние:\n— в мод можно поиграть\n— проект находится в разработке\n— история не завершена\n\nСсылка на мод\nСкачать мод",
+    "compatibility": null,
+    "images": [
+      "assets/covers/27-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2025-12-01T18:32:32+03:00"
+  },
+  {
+    "id": 30,
+    "title": "OneShot3D",
+    "category": "fan_game",
+    "description": "Фанат сделал ремейк Oneshot в 3D!...\n...С опозданием примерно на три года",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "Заброшен/Отменён",
+    "platforms": "PC",
+    "language": "Только английский",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "FunGames"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://bluebstophat.itch.io/oneshot-3d"
+      }
+    ],
+    "published_at": "2025-12-01T19:08:36+03:00",
+    "publication_details": "✨ OneShot3D\n\nФанат сделал ремейк Oneshot в 3D!...\n...С опозданием примерно на три года\n\n📊 Информация: \nСтатус: Заброшен/Отменён\nЯзык: Только английский\nПлатформа: PC",
+    "compatibility": null,
+    "images": [
+      "assets/covers/30-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2025-12-01T19:08:36+03:00"
+  },
+  {
+    "id": 33,
+    "title": "WorldMachineLoader",
+    "category": "modding_tool_or_patch",
+    "description": "Призван предоставить игрокам и разработчикам надежный и многофункциональный инструментарий для создания модификаций.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "Готов / Всё ещё разрабатывается",
+    "platforms": "PC",
+    "language": "только английский",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "download",
+        "label": "Скачать лоадер",
+        "url": "https://github.com/ref-err/WorldMachineLoader/releases"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на лоадер",
+        "url": "https://wml.ref-err.ru/"
+      },
+      {
+        "type": "other",
+        "label": "Моды",
+        "url": "https://wml.ref-err.ru/mods"
+      }
+    ],
+    "published_at": "2025-12-02T10:51:07+03:00",
+    "publication_details": "✨ WorldMachineLoader \n\nПризван предоставить игрокам и разработчикам надежный и многофункциональный инструментарий для создания модификаций.\n\n📊 Информация: \nСтатус: Готов / Всё ещё разрабатывается\nЯзык: только английский\nПлатформа: PC\n\n❓ Как установить:\nЗагрузите последнюю версию .zip с GitHub.\nИзвлеките содержимое в папку с игрой OneShot: World Machine Edition.\nЗапустите WorldMachineLoader.exe!",
+    "compatibility": null,
+    "images": [
+      "assets/covers/33-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2025-12-02T10:51:07+03:00"
+  },
+  {
+    "id": 47,
+    "title": "UnderShot: An Undertale X OneShot mod",
+    "category": "crossover_mod",
+    "description": "Мод, который полностью удаляет Фриск и заменяет его Нико. Действие происходит сразу после солнцестояния в Oneshot.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "релиз",
+    "platforms": "Windows, Linux.",
+    "language": "только английский ( не совмещайте русификатор и мод! )",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://gamejolt.com/games/undershot/860564"
+      }
+    ],
+    "published_at": "2025-12-05T14:09:25+03:00",
+    "publication_details": "✨ UnderShot: An Undertale X OneShot mod\n\nМод, который полностью удаляет Фриск и заменяет его Нико. Действие происходит сразу после солнцестояния в Oneshot.\n\n📊 Информация: \nСтатус: релиз\nЯзык: только английский ( не совмещайте русификатор и мод! )\nПлатформа: Windows, Linux.\n\n📌 Текущее состояние:\n— в мод можно поиграть\n— проект находится в разработке\n— история завершена",
+    "compatibility": null,
+    "images": [
+      "assets/covers/47-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2025-12-05T14:09:25+03:00"
+  },
+  {
+    "id": 60,
+    "title": "Cloverlink",
+    "category": "oneshot_mod",
+    "description": "Являясь духовным преемником OSEN (OneShot Equinox Network), Cloverlink создана командами разработчиков Astrabit и Eternabyt с целью стать самой глубокой и масштабной многопользовательской фан-игрой по OneShot, работающей на движке базовой игры! Проект стремится сохранить атмосферу и дух оригинальной игры, а также предоставить игрокам свободу в настройке и более крупный и активный мир, где можно проводить время и общаться с друзьями.",
+    "version": null,
+    "author": "Astrabit и Eternabyt",
+    "developer": null,
+    "team": null,
+    "status": "отменён",
+    "platforms": "PC",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://astrabit.itch.io/cloverlink"
+      }
+    ],
+    "published_at": "2025-12-08T15:21:43+03:00",
+    "notes": [
+      "В публикации отмечены риски безопасности при подключении к серверам."
+    ],
+    "publication_details": "✨ Cloverlink\n\nЯвляясь духовным преемником OSEN (OneShot Equinox Network), Cloverlink создана командами разработчиков Astrabit и Eternabyt с целью стать самой глубокой и масштабной многопользовательской фан-игрой по OneShot, работающей на движке базовой игры! Проект стремится сохранить атмосферу и дух оригинальной игры, а также предоставить игрокам свободу в настройке и более крупный и активный мир, где можно проводить время и общаться с друзьями.\n\n📊 Информация: \nСтатус: отменён\nЯзык только английский\nПлатформа: PC\n\n📌 Текущее состояние:\n⚠️ Уязвимость \n⚠️ Отсутствие SSL/TLS (Перехват данных)\n⚠️ Удаленное исполнение кода (eval)\n⚠️ Требуется полное доверие к подключаемому серверу!",
+    "compatibility": null,
+    "images": [
+      "assets/covers/60-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2025-12-08T15:21:43+03:00"
+  },
+  {
+    "id": 63,
+    "title": "OneShot: Equinox",
+    "category": "oneshot_mod",
+    "description": "Equinox - это мод для OneShot, добавляющий множество новых функций и областей (большая часть из которых - шутки), а также специальную главу, созданную фанатами после солнцестояния и \"Равноденствия\". Если вы закончили \"Солнцестояние\", чтобы получить к нему доступ, вам придется обратиться к определенной машине.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "в разработке?",
+    "platforms": "PC",
+    "language": "?только английский?",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на репозиторий мода",
+        "url": "https://kittehcreations.com/dl/"
+      }
+    ],
+    "published_at": "2025-12-10T23:50:28+03:00",
+    "publication_details": "✨ OneShot: Equinox\n\nEquinox - это мод для OneShot, добавляющий множество новых функций и областей (большая часть из которых - шутки), а также специальную главу, созданную фанатами после солнцестояния и \"Равноденствия\". Если вы закончили \"Солнцестояние\", чтобы получить к нему доступ, вам придется обратиться к определенной машине.\n\n📊 Информация: \nСтатус: в разработке?\nЯзык: ?только английский?\nПлатформа: PC\n\n📌 Текущее состояние:\n— в мод можно поиграть\n— проект находится в разработке\n— история не завершена",
+    "compatibility": null,
+    "images": [
+      "assets/covers/63-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2025-12-10T23:50:28+03:00"
+  },
+  {
+    "id": 65,
+    "title": "OneShot BLIZZARD",
+    "category": "fan_game",
+    "description": "История начинается после концовки оригинального OneShot «Солнцестояние», но когда Нико уходит вместо того, чтобы вернуться домой, он оказывается в новом, заснеженном мире.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "вышел / в разработке",
+    "platforms": "ALL ( запуск с браузера )",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "FanGames"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://scratch.mit.edu/projects/1242156640/"
+      }
+    ],
+    "published_at": "2025-12-13T08:43:44+03:00",
+    "publication_details": "✨ OneShot BLIZZARD\n\nИстория начинается после концовки оригинального OneShot «Солнцестояние», но когда Нико уходит вместо того, чтобы вернуться домой, он оказывается в новом, заснеженном мире.\n\n📊 Информация: \nСтатус: вышел / в разработке\nЯзык: англ.\nПлатформа: ALL ( запуск с браузера )",
+    "compatibility": null,
+    "images": [
+      "assets/covers/65-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2025-12-13T08:43:44+03:00"
+  },
+  {
+    "id": 66,
+    "title": "The Binding of Isaac: Rebirth - The Binding Of Niko",
+    "category": "crossover_mod",
+    "description": "The Binding of Niko переносит персонажа Нико из видеоигры Oneshot в новый мир....\nСолнце - это новый актив, который делает Нико достаточно сильным, чтобы побеждать врагов.",
+    "version": null,
+    "author": "elredix",
+    "developer": null,
+    "team": null,
+    "status": null,
+    "platforms": null,
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Isaac",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "other",
+        "label": "elredix",
+        "url": "https://steamcommunity.com/profiles/76561198925841301/myworkshopfiles/?appid=250900"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на мод(steam)",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3619227847"
+      }
+    ],
+    "published_at": "2025-12-14T21:34:41+03:00",
+    "publication_details": "✨ The Binding of Isaac: Rebirth - The Binding Of Niko\n\nThe Binding of Niko переносит персонажа Нико из видеоигры Oneshot в новый мир.... \nСолнце - это новый актив, который делает Нико достаточно сильным, чтобы побеждать врагов.\n\n📊 Информация: \nМОД НА ИГРУ The Binding Of Isaac.\nАвтор: elredix",
+    "compatibility": null,
+    "images": [
+      "assets/covers/66-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2025-12-14T21:34:41+03:00"
+  },
+  {
+    "id": 68,
+    "title": "OneShot: Red & Yellow",
+    "category": "oneshot_mod",
+    "description": "OneShot: Red & Yellow — Мод для OneShot, вдохновлённый одноимённой игрой Undertale: Red & Yellow от Shinix.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "в разработке",
+    "platforms": "PC",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://gamejolt.com/games/oneshot_red_and_yellow/976680"
+      }
+    ],
+    "published_at": "2025-12-16T14:26:31+03:00",
+    "publication_details": "✨ OneShot: Red & Yellow\n\nOneShot: Red & Yellow — Мод для OneShot, вдохновлённый одноимённой игрой Undertale: Red & Yellow от Shinix.\n\n📊 Информация: \nСтатус: в разработке \nЯзык: англ.\nПлатформа: PC",
+    "compatibility": null,
+    "images": [
+      "assets/covers/68-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2025-12-16T14:26:31+03:00"
+  },
+  {
+    "id": 73,
+    "title": "GTA San Andreas Niko Player Model mod",
+    "category": "crossover_mod",
+    "description": "🖥Нико из OneShot для GTA San Andreas\n\nОсобенностью является то, что глаза светятся в темноте.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": null,
+    "platforms": null,
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Other"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на модель",
+        "url": "https://www.gtainside.com/en/sanandreas/skins/173912-niko-oneshot-skin/"
+      }
+    ],
+    "published_at": "2025-12-17T10:33:54+03:00",
+    "publication_details": "✨ GTA San Andreas Niko Player Model mod\n\n🖥Нико из OneShot для GTA San Andreas \n\n⚡️Особенностью является то, что глаза светятся в темноте.\n\nСсылка на модель",
+    "compatibility": null,
+    "images": [
+      "assets/covers/73-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2025-12-17T10:33:54+03:00"
+  },
+  {
+    "id": 94,
+    "title": "OneShot: Eclipse",
+    "category": "oneshot_mod",
+    "description": "OneShot: Eclipse — Через некоторое время после восстановления кода и отправки Нико домой он снова оказывается в мире, который он спас. Но что-то не совсем так, что очень быстро становится очевидны.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "в разработке / демо",
+    "platforms": "PC, ?Android?",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mods"
+    ],
+    "links": [],
+    "published_at": "2026-01-01T12:57:02+03:00",
+    "publication_details": "✨ OneShot: Eclipse\n\nOneShot: Eclipse — Через некоторое время после восстановления кода и отправки Нико домой он снова оказывается в мире, который он спас. Но что-то не совсем так, что очень быстро становится очевидны.\n\n📊 Информация: \nСтатус: в разработке / демо\nЯзык: англ.\nПлатформа: PC, ?Android?\n\n📌 Текущее состояние:\n— в мод можно поиграть\n— проект находится в разработке\n— история не завершена",
+    "compatibility": null,
+    "images": [
+      "assets/covers/94-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-01-01T12:57:02+03:00"
+  },
+  {
+    "id": 97,
+    "title": "OneShot Aftermath Demo 2018",
+    "category": "oneshot_mod",
+    "description": "OneShot Aftermath - это фанатское продолжение сюрреалистичной приключенческой игры-головоломки OneShot. Спустя несколько лет после событий Solstice вы с Нико возвращаетесь в этот мир. Это повлечёт за собой последствия. Хотите продолжить?",
+    "version": "Demo 2018",
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "Отменён / Перенесён",
+    "platforms": "ПК, ?Android?",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mods"
+    ],
+    "links": [],
+    "published_at": "2026-01-02T12:17:02+03:00",
+    "publication_details": "✨ OneShot Aftermath\n        Demo 2018\n\nOneShot Aftermath - это фанатское продолжение сюрреалистичной приключенческой игры-головоломки OneShot. Спустя несколько лет после событий Solstice вы с Нико возвращаетесь в этот мир. Это повлечёт за собой последствия. Хотите продолжить?\n\n📊 Информация: \nСтатус: Отменён / Перенесён\nЯзык: англ.\nПлатформа: ПК, ?Android?\n\n📌 Текущее состояние:\n— в мод можно поиграть\n— проект находится в сыром состоянии\n— история не завершена\n\nУстановка мода:\n1. Требуются оригинальные файлы игры.\n2. Скачать архив, распаковать.\n3. Распакованные файлы кидать с заменой в корень игры",
+    "compatibility": null,
+    "images": [
+      "assets/covers/97-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-01-02T12:17:02+03:00"
+  },
+  {
+    "id": 98,
+    "title": "OneShot: Metamorphosis",
+    "category": "oneshot_mod",
+    "description": "OneShot: Metamorphosis - Эта история, вдохновлённая бесплатным спрайтом Niko(как я понял freeware версия), рассказывает о том, что могло привести к (не)кошачьей головоломке и что могло за этим последовать...",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "вышел",
+    "platforms": "ПК, ?Android?",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://zimberzimber.itch.io/oneshot-metamorphosis"
+      }
+    ],
+    "published_at": "2026-01-03T13:10:10+03:00",
+    "publication_details": "✨ OneShot: Metamorphosis\n\nOneShot: Metamorphosis - Эта история, вдохновлённая бесплатным спрайтом Niko(как я понял freeware версия), рассказывает о том, что могло привести к (не)кошачьей головоломке и что могло за этим последовать...\n\n📊 Информация: \nСтатус: вышел\nЯзык: англ.\nПлатформа: ПК, ?Android?\n\n📌 Текущее состояние:\n— в мод можно поиграть\n— проект находится в готовом состоянии\n— история завершена",
+    "compatibility": null,
+    "images": [
+      "assets/covers/98-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-01-03T13:10:10+03:00"
+  },
+  {
+    "id": 100,
+    "title": "OneShot²",
+    "category": "oneshot_mod",
+    "description": "Продолжение приключений Нико после событий Solstice в оригинальной OneShot. Этот фанатский проект переносит вас обратно в мета-мир, где знакомые механики встречаются с новыми вызовами и сюжетом.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "ранняя версия / демо",
+    "platforms": "ПК, ?Android?",
+    "language": "англ. (зависит от версии)",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://gamejolt.com/games/oneshot2/523219"
+      },
+      {
+        "type": "video",
+        "label": "Game Development Log 1",
+        "url": "https://www.youtube.com/watch?v=TsvA3JoXxgg"
+      }
+    ],
+    "published_at": "2026-01-08T19:22:37+03:00",
+    "publication_details": "✨ OneShot²\n\nПродолжение приключений Нико после событий Solstice в оригинальной OneShot. Этот фанатский проект переносит вас обратно в мета-мир, где знакомые механики встречаются с новыми вызовами и сюжетом.\n\n📊 Информация: \nСтатус: ранняя версия / демо\nЯзык: англ. (зависит от версии)\nПлатформа: ПК, ?Android?\n\n📌 Текущее состояние:\n— в мод можно поиграть\n— проект находится в ОЧЕНЬ сыром виде\n— история не завершена",
+    "compatibility": null,
+    "images": [
+      "assets/covers/100-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-01-08T19:22:37+03:00"
+  },
+  {
+    "id": 103,
+    "title": "OneShot Rampocalypse 1 & 2",
+    "category": "oneshot_mod",
+    "description": "OneShot: Rampocalypse — это серия модов OneShot, состоящая из трёх частей, каждая из которых основана на ролевой игре, проходившей в мае 2019 года. Суть ролевой игры заключалась в том, что бараны пытались уничтожить мир.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "завершён / заброшен",
+    "platforms": "ПК, ?Android?",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://gamejolt.com/games/oneshotrampocalypse/448541"
+      }
+    ],
+    "published_at": "2026-01-09T11:49:21+03:00",
+    "publication_details": "✨ OneShot Rampocalypse 1 & 2\n\nOneShot: Rampocalypse — это серия модов OneShot, состоящая из трёх частей, каждая из которых основана на ролевой игре, проходившей в мае 2019 года. Суть ролевой игры заключалась в том, что бараны пытались уничтожить мир.\n\n📊 Информация: \nСтатус: завершён / заброшен\nЯзык: англ.\nПлатформа: ПК, ?Android?\n\n📌 Текущее состояние:\n— в мод можно поиграть\n— проект находится в разработке\n— история не завершена",
+    "compatibility": null,
+    "images": [
+      "assets/covers/103-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-01-09T11:49:21+03:00"
+  },
+  {
+    "id": 108,
+    "title": "OurShot",
+    "category": "fan_game",
+    "description": "OurShot - это игра для фанатов Oneshot, в которой главное - сделать Нико немного более независимым в выборе вами роли \"Бога\".",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "в разработке / демо",
+    "platforms": "ПК ( фан игра на движке Unity )",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "FanGames"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на фан игру",
+        "url": "https://birdysniko.itch.io/ourshot-old-testers-version"
+      }
+    ],
+    "published_at": "2026-01-11T23:35:24+03:00",
+    "publication_details": "✨ OurShot\n\nOurShot - это игра для фанатов Oneshot, в которой главное - сделать Нико немного более независимым в выборе вами роли \"Бога\".\n\n📊 Информация: \nСтатус: в разработке / демо\nЯзык: англ.\nПлатформа: ПК ( фан игра на движке Unity )\n\n📌 Текущее состояние:\n— в мод можно поиграть\n— проект находится в сыром виде\n— история не завершена",
+    "compatibility": null,
+    "images": [
+      "assets/covers/108-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-01-11T23:35:24+03:00"
+  },
+  {
+    "id": 109,
+    "title": "Niko SMS Sonic",
+    "category": "crossover_mod",
+    "description": "Niko SMS Sonic — модификация игры Sonic the hedgehog под управлением Sega Master System.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "завершён / неизвестно",
+    "platforms": "ALL ( Эмулятор )",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "oneshot",
+      "mods"
+    ],
+    "links": [],
+    "published_at": "2026-01-16T23:03:20+03:00",
+    "publication_details": "✨ Niko SMS Sonic\n\nNiko SMS Sonic — модификация игры Sonic the hedgehog под управлением Sega Master System.\n\n📊 Информация: \nСтатус: завершён / неизвестно\nЯзык: англ.\nПлатформа: ALL ( Эмулятор )\n\n📌 Текущее состояние:\n— в мод можно поиграть\n— проект находится в.... завершённом состоянии?\n— история возможно завершена.\n\n❓Запускаете мод через любые эмуляторы. Советую RetroArch.",
+    "compatibility": null,
+    "images": [
+      "assets/covers/109-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-01-16T23:03:20+03:00"
+  },
+  {
+    "id": 113,
+    "title": "Niko Plush Mod (Hytale mod)",
+    "category": "crossover_mod",
+    "description": "Добавляет в ваш мир Hytale плюшевую фигурку Нико из игры OneShot, которую можно создать. При взаимодействии с плюшевой фигуркой, когда она лежит на земле, можно выбрать один из трёх вариантов: она может держать лампочку, не держать её или вытянуть руки.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "вышел",
+    "platforms": "❌",
+    "language": "❌",
+    "engine": null,
+    "tags": [
+      "mods",
+      "hytale"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://kittehcreations.com/dl/Mods/Hytale/"
+      }
+    ],
+    "published_at": "2026-01-17T21:07:19+03:00",
+    "publication_details": "✨ Niko Plush Mod (Hytale mod)\n\nДобавляет в ваш мир Hytale плюшевую фигурку Нико из игры OneShot, которую можно создать. При взаимодействии с плюшевой фигуркой, когда она лежит на земле, можно выбрать один из трёх вариантов: она может держать лампочку, не держать её или вытянуть руки. \n\n📊 Информация: \nСтатус: вышел\nЯзык: ❌\nПлатформа: ❌\n\n❓ Как установить мод?\nРаспакуйте содержимое загруженного ZIP-архива в папку «mods» вашего мира Hytale.",
+    "compatibility": null,
+    "images": [
+      "assets/covers/113-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-01-17T21:07:19+03:00"
+  },
+  {
+    "id": 117,
+    "title": "OneShit ( такое тоже есть )",
+    "category": "oneshot_mod",
+    "description": null,
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "отменён",
+    "platforms": "PC, ?Android?",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "mods",
+      "oneshot"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://gamejolt.com/games/oneshitmod/428812"
+      }
+    ],
+    "published_at": "2026-01-18T23:46:18+03:00",
+    "publication_details": "✨ OneShit ( такое тоже есть )\n\nОписания нету(\n\n📊 Информация: \nСтатус: отменён\nЯзык: англ.\nПлатформа: PC, ?Android?\n\n❓ Как установить мод?\nРаспакуйте содержимое загруженного ZIP-архива в корневую папку OneShot ( 2016 )",
+    "compatibility": null,
+    "images": [
+      "assets/covers/117-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-01-18T23:46:18+03:00"
+  },
+  {
+    "id": 119,
+    "title": "Lightbulb [OneShot] (Garry's Mod addon)",
+    "category": "crossover_mod",
+    "description": "Лампочка от OneShot, также известная в игре как Солнце, теперь доступна в GMod!",
+    "version": null,
+    "author": "Virepon (Тгк @nikoya_sebe)",
+    "developer": null,
+    "team": null,
+    "status": null,
+    "platforms": null,
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Other"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на аддон",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3651122577&searchtext=Lightbulb"
+      }
+    ],
+    "published_at": "2026-01-22T20:34:30+03:00",
+    "publication_details": "✨ Lightbulb [OneShot] (Garry's Mod addon)\n\nЛампочка от OneShot, также известная в игре как Солнце, теперь доступна в GMod!\n\n🗣️ Автор: Virepon (Тгк @nikoya_sebe)",
+    "compatibility": null,
+    "images": [
+      "assets/covers/119-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-01-22T20:34:30+03:00"
+  },
+  {
+    "id": 120,
+    "title": "1 Апрельский мод",
+    "category": "oneshot_mod",
+    "description": "Если зайти в OneShot первого апреля, то иконка Нико заменится на нарисованного, а голос будет состоять из мяуканий.\n💭 НО я сделал мод который позволяет добавить эту посхалку в независимости от даты.",
+    "version": null,
+    "author": "vexar",
+    "developer": null,
+    "team": null,
+    "status": null,
+    "platforms": null,
+    "language": null,
+    "engine": null,
+    "tags": [
+      "mods",
+      "oneshot"
+    ],
+    "links": [],
+    "published_at": "2026-01-27T22:24:57+03:00",
+    "publication_details": "✨ 1 Апрельский мод\n\nЕсли зайти в OneShot первого апреля, то иконка Нико заменится на нарисованного, а голос будет состоять из мяуканий.\n💭 НО я сделал мод который позволяет добавить эту посхалку в независимости от даты.\n\n❓ Как установить мод?\nРаспакуйте содержимое загруженного ZIP-архива в корневую папку OneShot ( 2016 )\n\n 🗣️ Автор: vexar",
+    "compatibility": null,
+    "images": [
+      "assets/covers/120-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-01-27T22:24:57+03:00"
+  },
+  {
+    "id": 121,
+    "title": "Sleep. Niko Sim.",
+    "category": "fan_game",
+    "description": "Нико спит. И всё.\n\nR - Сменить музыку\nEsc - Выход",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": null,
+    "platforms": null,
+    "language": null,
+    "engine": null,
+    "tags": [
+      "oneshot"
+    ],
+    "links": [],
+    "published_at": "2026-02-10T09:04:46+03:00",
+    "publication_details": "✨Sleep. Niko Sim.\n\nНико спит. И всё.\n\nR - Сменить музыку\nEsc - Выход",
+    "compatibility": null,
+    "images": [],
+    "updates": [],
+    "updated_at": "2026-02-10T09:04:46+03:00"
+  },
+  {
+    "id": 125,
+    "title": "Oneshot - Niko holding stuff",
+    "category": "crossover_mod",
+    "description": "Модель Нико для игры Voices of the void. Печатается на 3д принтере.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": null,
+    "platforms": null,
+    "language": null,
+    "engine": null,
+    "tags": [
+      "oneshot",
+      "votv"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на модель",
+        "url": "https://github.com/madrod228/voicesoftheprinter/raw/main/The%20Archive/Page%20013/Niko(Oneshot)HoldingStuff_by%20_pockpock.7z"
+      }
+    ],
+    "published_at": "2026-02-12T17:10:03+03:00",
+    "publication_details": "✨ Oneshot - Niko holding stuff\n\nМодель Нико для игры Voices of the void. Печатается на 3д принтере.\n\n❓ Как установить?\n\nЧтобы распечатать 3D модели, нужно закинуть файлы в папку Printer.\n\nПуть к папке: C:\\Users\\Имя_Пользователя\\AppData\\Local\\VotV\\Assets\\meshes\\printer\n\nСокращённый путь: %localappdata%\\Votv\\Assets\\meshes\\printer\n\n⬇️⬇️Более подробная инструкция⬇️⬇️\n\n\nПошаговое импортирование моделей\n\nПерейдите в %localappdata%\\Votv\\Assets\\meshes\\printer\nСоздайте папку с названием будущей модели\nПерейдите в эту папку\nПереместите модель в формате obj в папку\nПереименуйте перемещённую модель по шаблону(с включёнными расширениями): название_папки.obj. Пример: Модель.obj\nПереместите текстуры модели в папку.\nПереименуйте перемещённые текстуры по формату(ниже таблица с префиксами текстур): (префикс)_(наименование модели/материала).png\nПо желанию(создать/скопировать properties.cfg)",
+    "compatibility": null,
+    "images": [
+      "assets/covers/125-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-02-12T17:10:03+03:00"
+  },
+  {
+    "id": 131,
+    "title": "Niko from oneshot :3",
+    "category": "crossover_mod",
+    "description": "Нико из игры OneShot прямо в People playground.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": null,
+    "platforms": null,
+    "language": null,
+    "engine": null,
+    "tags": [
+      "oneshot"
+    ],
+    "links": [
+      {
+        "type": "download",
+        "label": "Скачать постройку ( steam )",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3136758758&searchtext=Niko"
+      }
+    ],
+    "published_at": "2026-02-13T07:50:21+03:00",
+    "publication_details": "✨ Niko from oneshot :3\n\nНико из игры OneShot прямо в People playground.",
+    "compatibility": null,
+    "images": [
+      "assets/covers/131-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-02-13T07:50:21+03:00"
+  },
+  {
+    "id": 135,
+    "title": "Niko hud ( Garry's mod )",
+    "category": "crossover_mod",
+    "description": "Аналог Live Niko Reaction из TF2C, но Нико теперь реагирует не на криты, а на ваше ХП.",
+    "version": null,
+    "author": "FLAN ( его тгк: @Flan_Oneshot )",
+    "developer": null,
+    "team": null,
+    "status": null,
+    "platforms": null,
+    "language": null,
+    "engine": null,
+    "tags": [
+      "oneshot",
+      "gmod"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на аддон ( steam )",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3588054545&searchtext="
+      }
+    ],
+    "published_at": "2026-02-13T21:34:14+03:00",
+    "publication_details": "✨ Niko hud ( Garry's mod )\n\nАналог Live Niko Reaction из TF2C, но Нико теперь реагирует не на криты, а на ваше ХП.\n\n🗣️ Автор: FLAN ( его тгк: @Flan_Oneshot )",
+    "compatibility": null,
+    "images": [
+      "assets/covers/135-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-02-13T21:34:14+03:00"
+  },
+  {
+    "id": 146,
+    "title": "Niko Onecraft Model (Minecraft)",
+    "category": "crossover_mod",
+    "description": "Буквально моделька Нико для Майнкрафта.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": null,
+    "platforms": null,
+    "language": null,
+    "engine": null,
+    "tags": [
+      "oneshot",
+      "minecraft"
+    ],
+    "links": [
+      {
+        "type": "download",
+        "label": "Скачать модель",
+        "url": "https://drive.google.com/file/d/1G2AKcDkf3RyhfTgg4Iz6MhY7rDQbbk9F/view?usp=drivesdk"
+      }
+    ],
+    "published_at": "2026-02-15T00:13:40+03:00",
+    "publication_details": "✨ Niko Onecraft Model (Minecraft)\n\nБуквально моделька Нико для Майнкрафта.\n\n❓ Как установить?\nПока сам не знаю, вроде с помощью мода Customizable Player Models. ( попозже инструкцию сделаю )",
+    "compatibility": null,
+    "images": [
+      "assets/covers/146-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-02-15T00:13:40+03:00"
+  },
+  {
+    "id": 149,
+    "title": "Castle Crashers - [💡NIKO-ONESHOT]",
+    "category": "crossover_mod",
+    "description": "Нико — главный герой игры Oneshot",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": null,
+    "platforms": null,
+    "language": null,
+    "engine": null,
+    "tags": [
+      "oneshot"
+    ],
+    "links": [
+      {
+        "type": "download",
+        "label": "Скачать мод",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3544477235"
+      },
+      {
+        "type": "download",
+        "label": "Скачать мод(Нико без шляпы)",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3562075677"
+      }
+    ],
+    "published_at": "2026-02-17T22:51:44+03:00",
+    "publication_details": "✨ Castle Crashers - [💡NIKO-ONESHOT]\n\nНико — главный герой игры Oneshot",
+    "compatibility": null,
+    "images": [
+      "assets/covers/149-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-02-17T22:51:44+03:00"
+  },
+  {
+    "id": 152,
+    "title": "OneShot «Исправленный русификатор»",
+    "category": "oneshot_translation",
+    "description": "Данные русификаторы созданы на замену официальным, в которых изобилуют ошибки перевода.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": null,
+    "platforms": null,
+    "language": null,
+    "engine": null,
+    "tags": [
+      "oneshot"
+    ],
+    "links": [
+      {
+        "type": "download",
+        "label": "Скачать мод (2016)Скачать мод (WME)",
+        "url": "https://www.playground.ru/oneshot/file/oneshot_ispravlennyj_rusifikator-1706197"
+      }
+    ],
+    "published_at": "2026-02-18T16:58:17+03:00",
+    "publication_details": "✨ OneShot «Исправленный русификатор»\n\nДанные русификаторы созданы на замену официальным, в которых изобилуют ошибки перевода.",
+    "compatibility": null,
+    "images": [
+      "assets/covers/152-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-02-18T16:58:17+03:00"
+  },
+  {
+    "id": 157,
+    "title": "OneShot: Fallback",
+    "category": "fan_game",
+    "description": "Нико здесь больше нет, мир полностью спасён. Но остался один незавершённый процесс — не World Machine, а что-то меньшее. Он активируется один раз, случайно.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "когда-нибудь выйдет",
+    "platforms": "PC",
+    "language": "русский, английский",
+    "engine": null,
+    "tags": [
+      "oneshot",
+      "fallback"
+    ],
+    "links": [],
+    "published_at": "2026-02-20T18:13:33+03:00",
+    "publication_details": "✨ OneShot: Fallback\n\nНико здесь больше нет, мир полностью спасён. Но остался один незавершённый процесс — не World Machine, а что-то меньшее. Он активируется один раз, случайно.\n\n📊 Информация:\nСтатус: когда-нибудь выйдет\nЯзык: русский, английский\nПлатформа: PC\n\n⚠️ На данный момент разработка возобновлена.",
+    "compatibility": null,
+    "images": [],
+    "updates": [],
+    "updated_at": "2026-02-20T18:13:33+03:00"
+  },
+  {
+    "id": 158,
+    "title": "OneShot: The Tarion Machine",
+    "category": "oneshot_mod",
+    "description": "Способ извлечь больше пользы из «Мировой машины».\nСпособ выйти за пределы воспоминаний первоначального героя этой симуляции.\n...и получить шанс помочь кому-то другому.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": null,
+    "platforms": null,
+    "language": null,
+    "engine": null,
+    "tags": [
+      "oneshot",
+      "mods"
+    ],
+    "links": [
+      {
+        "type": "other",
+        "label": "Itch.io",
+        "url": "https://Itch.io"
+      },
+      {
+        "type": "download",
+        "label": "Скачать мод",
+        "url": "https://redstoneruler.itch.io/the-tarion-machine"
+      }
+    ],
+    "published_at": "2026-02-21T23:20:59+03:00",
+    "publication_details": "✨ OneShot: The Tarion Machine\n\nСпособ извлечь больше пользы из «Мировой машины».\nСпособ выйти за пределы воспоминаний первоначального героя этой симуляции.\n...и получить шанс помочь кому-то другому.\n\n❓ Как установить мод?\nРаспакуйте содержимое загруженного ZIP-архива в корневую папку OneShot (2016).",
+    "compatibility": null,
+    "images": [
+      "assets/covers/158-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-02-21T23:20:59+03:00"
+  },
+  {
+    "id": 164,
+    "title": "Niko Speak!",
+    "category": "oneshot_mod",
+    "description": "Niko Speak! — это простая модификация типа кликера для OneShot: World Machine Edition",
+    "version": null,
+    "author": "referr",
+    "developer": null,
+    "team": null,
+    "status": null,
+    "platforms": null,
+    "language": null,
+    "engine": null,
+    "tags": [
+      "oneshot",
+      "mods"
+    ],
+    "links": [
+      {
+        "type": "download",
+        "label": "Скачать мод",
+        "url": "https://github.com/ref-err/nikospeak-wml/releases"
+      }
+    ],
+    "published_at": "2026-02-24T20:53:34+03:00",
+    "publication_details": "✨ Niko Speak!\n\nNiko Speak! — это простая модификация типа кликера для OneShot: World Machine Edition\n\n🗣️ Автор: referr",
+    "compatibility": "OneShot: World Machine Edition",
+    "images": [
+      "assets/covers/164-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-02-24T20:53:34+03:00"
+  },
+  {
+    "id": 166,
+    "title": "OneShot Mobile",
+    "category": "port_or_remake",
+    "description": "Порт игры OneShot основный на версии 2014 года. Находится в разработке.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": null,
+    "platforms": null,
+    "language": null,
+    "engine": null,
+    "tags": [
+      "oneshot"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на игру",
+        "url": "https://drive.google.com/file/d/1lrUaQJh5no71CLiYkQpYmle4tum2CkMs/view?usp=sharing"
+      }
+    ],
+    "published_at": "2026-02-26T22:40:27+03:00",
+    "publication_details": "✨ OneShot Mobile\n\nПорт игры OneShot основный на версии 2014 года. Находится в разработке.",
+    "compatibility": "OneShot Freeware (2014)",
+    "images": [
+      "assets/covers/166-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-02-26T22:40:27+03:00"
+  },
+  {
+    "id": 167,
+    "title": "OneShot: System Call (demo)",
+    "category": "oneshot_mod",
+    "description": "Oneshot: System Call — это модификация для игры 2016 года, цель которой — добавить в неё контент после прохождения основной игры.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": null,
+    "platforms": null,
+    "language": null,
+    "engine": null,
+    "tags": [
+      "oneshot",
+      "mods"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://venomdorian.itch.io/oneshot-system-call"
+      }
+    ],
+    "published_at": "2026-02-28T08:06:40+03:00",
+    "publication_details": "✨ OneShot: System Call (demo)\n\nOneshot: System Call — это модификация для игры 2016 года, цель которой — добавить в неё контент после прохождения основной игры.\n\n❓ Как установить мод?\nРаспакуйте содержимое загруженного ZIP-архива в корневую папку OneShot ( 2016 )",
+    "compatibility": "OneShot 2016",
+    "images": [
+      "assets/covers/167-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-02-28T08:06:40+03:00"
+  },
+  {
+    "id": 171,
+    "title": "OneShot: LEMON",
+    "category": "fan_game",
+    "description": "Это фанатская игра по мотивам OneShot и Portal.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "в разработке / демо",
+    "platforms": "ALL ( фан игра сделанная на Scratch)",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "oneshot",
+      "fangames"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на фан игру",
+        "url": "https://scratch.mit.edu/projects/1269822246/"
+      }
+    ],
+    "published_at": "2026-03-01T16:11:35+03:00",
+    "publication_details": "✨ OneShot: LEMON\n\nЭто фанатская игра по мотивам OneShot и Portal.\n\n📊 Информация: \nСтатус: в разработке / демо\nЯзык: англ.\nПлатформа: ALL ( фан игра сделанная на Scratch)\nVirusTotal: OK\n\n📌 Текущее состояние:\n— в мод можно поиграть\n— проект находится в сыром виде\n— история не завершена",
+    "compatibility": null,
+    "images": [
+      "assets/covers/171-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-03-01T16:11:35+03:00"
+  },
+  {
+    "id": 178,
+    "title": "OneShot: The Prophet",
+    "category": "fan_game",
+    "description": "Oneshot: The Prophet — это шуточная фанатская игра по Oneshot, по структуре больше похожая на обычную RPG.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "заброшен / демо",
+    "platforms": "PC",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "oneshot",
+      "mods"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "OK",
+        "url": "https://www.virustotal.com/gui/file/fb145ab04f3ec2a4578788dacbda601806b4274cae431cb0a9920877b440e2ac?nocache=1"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на фан игру",
+        "url": "https://gamejolt.com/games/exposition-dump-robot-is-evil-now-what/687747"
+      }
+    ],
+    "published_at": "2026-03-02T17:21:47+03:00",
+    "publication_details": "✨ OneShot: The Prophet\n\nOneshot: The Prophet — это шуточная фанатская игра по Oneshot, по структуре больше похожая на обычную RPG.\n\n📊 Информация: \nСтатус: заброшен / демо\nЯзык: англ.\nПлатформа: PC\nVirusTotal: OK\n\n📌 Текущее состояние:\n— в мод можно поиграть\n— проект находится в сыром виде\n— история не завершена",
+    "compatibility": null,
+    "images": [
+      "assets/covers/178-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-03-02T17:21:47+03:00"
+  },
+  {
+    "id": 181,
+    "title": "AnagramShot",
+    "category": "oneshot_mod",
+    "description": "Вы когда-нибудь хотели переиграть игру, не понимая ни слова из того, что там происходит?",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "вышел",
+    "platforms": "PC, Android?",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "oneshot",
+      "mods"
+    ],
+    "links": [],
+    "published_at": "2026-03-04T21:13:26+03:00",
+    "publication_details": "✨ AnagramShot\n\nВы когда-нибудь хотели переиграть игру, не понимая ни слова из того, что там происходит?\n\n📊 Информация: \nСтатус: вышел\nЯзык: англ.\nПлатформа: PC, Android?\n\n📌 Текущее состояние:\n— в мод можно поиграть\n— проект находится в готовом виде\n— история завершена\n\n❓ Как установить мод?\nЗамените файл xScripts.rxdata в папке \\OneShot\\Data",
+    "compatibility": null,
+    "images": [
+      "assets/covers/181-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-03-04T21:13:26+03:00"
+  },
+  {
+    "id": 184,
+    "title": "OtherSide",
+    "category": "oneshot_mod",
+    "description": null,
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "в разработке / альфа",
+    "platforms": "PC, Android?",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "oneshot",
+      "mods"
+    ],
+    "links": [
+      {
+        "type": "other",
+        "label": "Ссылка мод",
+        "url": "https://discwriter.itch.io/otherside"
+      }
+    ],
+    "published_at": "2026-03-05T17:48:12+03:00",
+    "publication_details": "✨ OtherSide\n\nОписания нету\n\n📊 Информация: \nСтатус: в разработке / альфа\nЯзык: англ.\nПлатформа: PC, Android?\n\n📌 Текущее состояние:\n— в мод можно поиграть\n— проект находится в сыром виде\n— история не завершена\n\n❓ Как установить мод?\nЗамените файлы в корневой папке OneShot.",
+    "compatibility": null,
+    "images": [
+      "assets/covers/184-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-03-05T17:48:12+03:00"
+  },
+  {
+    "id": 185,
+    "title": "OneShot: Ultima Solis",
+    "category": "fan_game",
+    "description": "Короткий и приятный эпилог к ​​потрясающей игре OneShot",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "релиз",
+    "platforms": "PC",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "oneshot",
+      "fangames"
+    ],
+    "links": [
+      {
+        "type": "other",
+        "label": "OneShot",
+        "url": "https://futurecat.itch.io/oneshot"
+      },
+      {
+        "type": "security_report",
+        "label": "False detection.",
+        "url": "https://www.virustotal.com/gui/file/28294fec21e47258f3fe9fb15e0103b99f27d7acace2d64a5a217067aae8847e"
+      },
+      {
+        "type": "other",
+        "label": "Ссылка фан игру",
+        "url": "https://arched2135.itch.io/oneshot-ultima-solis"
+      }
+    ],
+    "published_at": "2026-03-06T14:08:36+03:00",
+    "publication_details": "✨ OneShot: Ultima Solis\n\nКороткий и приятный эпилог к ​​потрясающей игре OneShot\n\n📊 Информация: \nСтатус: релиз\nЯзык: англ.\nПлатформа: PC\nVirusTotal: False detection.\n\n📌 Текущее состояние:\n— в мод можно поиграть\n— проект находится в готовом виде\n— история завершена\n\n❓ Как установить мод?\nЗапустите .exe файл",
+    "compatibility": null,
+    "images": [
+      "assets/covers/185-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-03-06T14:08:36+03:00"
+  },
+  {
+    "id": 186,
+    "title": "Нико Против Лунтика X",
+    "category": "fan_game",
+    "description": "Новое приключение Нико. События игры происходят после Solstice пути из оригинальной игры. Ваша главная (и единственная на этот раз) цель, вернуть Нико домой любой ценой. В игре есть 8 концовок, попробуйте найти наилучшую.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "релиз",
+    "platforms": "PC",
+    "language": "рус.",
+    "engine": null,
+    "tags": [
+      "oneshot",
+      "fangames"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "false detected",
+        "url": "https://www.virustotal.com/gui/file/b49e14595ba81c5f7b6db1183219a0f7037d5961b1890d8c673352270783f613/detection"
+      },
+      {
+        "type": "other",
+        "label": "Ссылка фан игру",
+        "url": "https://gamejolt.com/games/nvslx/1029828"
+      }
+    ],
+    "published_at": "2026-03-13T12:01:38+03:00",
+    "publication_details": "✨ Нико Против Лунтика X\n\nНовое приключение Нико. События игры происходят после Solstice пути из оригинальной игры. Ваша главная (и единственная на этот раз) цель, вернуть Нико домой любой ценой. В игре есть 8 концовок, попробуйте найти наилучшую. \n\n📊 Информация: \nСтатус: релиз\nЯзык: рус.\nПлатформа: PC\nVirusTotal: false detected ( игра загружена на GameJolt, вирусов нет )\n\n\n📌 Текущее состояние:\n— в мод можно поиграть\n— проект находится в готовом виде\n— история завершена\n\n❓ Как установить мод?\nРаспакуйте архив и запустите файл NikoVsLuntikX.exe",
+    "compatibility": null,
+    "images": [
+      "assets/covers/186-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-03-13T12:01:38+03:00"
+  },
+  {
+    "id": 189,
+    "title": "Oneshot(legacy)",
+    "category": "port_or_remake",
+    "description": "Порт OneShot который можно запустить везде с помощью браузера. Основан на версии 2014 года.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "релиз",
+    "platforms": "ALL",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "oneshot"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на игру",
+        "url": "https://gn-math.dev/?id=622"
+      }
+    ],
+    "published_at": "2026-03-16T13:46:41+03:00",
+    "publication_details": "✨ Oneshot(legacy)\n\nПорт OneShot который можно запустить везде с помощью браузера. Основан на версии 2014 года.\n\n📊 Информация: \nСтатус: релиз\nЯзык: англ.\nПлатформа: ALL\nVirusTotal: невозможно проверить файл.\n\n📌 Текущее состояние:\n— в порт можно поиграть\n— проект находится в готовом виде\n— история завершена\n\n❓ Как установить мод?\nЗапустите .html файл",
+    "compatibility": "OneShot Freeware (2014)",
+    "images": [
+      "assets/covers/189-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-03-16T13:46:41+03:00"
+  },
+  {
+    "id": 190,
+    "title": "Oneshot roomba (Minecraft)",
+    "category": "crossover_mod",
+    "description": "Переименование бамбукового плота в \"Roomba\" или \"Niko's Roomba\" превратит его в большую комнатную, и вы сможете прокатиться на нем!",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "релиз",
+    "platforms": "ALL",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "oneshot"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://modrinth.com/resourcepack/oneshot-roomba"
+      }
+    ],
+    "published_at": "2026-03-17T08:34:05+03:00",
+    "publication_details": "✨ Oneshot roomba (Minecraft)\n\nПереименование бамбукового плота в \"Roomba\" или \"Niko's Roomba\" превратит его в большую комнатную, и вы сможете прокатиться на нем!\n\n📊 Информация: \nСтатус: релиз\nПлатформа: ALL\nVirusTotal: невозможно проверить файл.\n\n📌 Текущее состояние:\n— в мод можно поиграть\n— проект находится в готовом виде",
+    "compatibility": null,
+    "images": [
+      "assets/covers/190-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-03-17T08:34:05+03:00"
+  },
+  {
+    "id": 191,
+    "title": "Niko and the Wheat Machine!",
+    "category": "fan_game",
+    "description": "Вы играли в Oneshot и хотели бы продолжить играть за Нико? Начните заниматься фермерством с Нико!\nВыращивайте пшеницу, собирайте яйца с кур, подоите корову ведром и готовьте панкейки!",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "демо/заброшено",
+    "platforms": "PC",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "oneshot",
+      "fangames"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "OK",
+        "url": "https://www.virustotal.com/gui/file-analysis/YjY3ZjZlODc3N2I2YTcwYjllNDg4NmQ1ZTRlYzE0NWI6MTc3MzcyNjQxMQ=="
+      },
+      {
+        "type": "other",
+        "label": "Ссылка фан игру",
+        "url": "https://remie92.itch.io/niko-and-the-wheat-machine"
+      }
+    ],
+    "published_at": "2026-03-17T08:52:05+03:00",
+    "publication_details": "✨ Niko and the Wheat Machine!\n\nВы играли в Oneshot и хотели бы продолжить играть за Нико? Начните заниматься фермерством с Нико!\nВыращивайте пшеницу, собирайте яйца с кур, подоите корову ведром и готовьте панкейки!\n\n📊 Информация: \nСтатус: демо/заброшено\nЯзык: англ.\nПлатформа: PC\nVirusTotal: OK\n\n📌 Текущее состояние:\n— в проект можно поиграть\n— проект находится в сыром виде\n— история не завершена\n\n❓ Как установить мод?\nРаспакуйте архив и запустите файл NikoFarm.exe",
+    "compatibility": null,
+    "images": [
+      "assets/covers/191-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-03-17T08:52:05+03:00"
+  },
+  {
+    "id": 192,
+    "title": "Niko Oneshot icons for Team Fortress 2",
+    "category": "crossover_mod",
+    "description": "Мод заменяет все значки классов на значки Нико из игры Oneshot.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "релиз",
+    "platforms": "ALL",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "TF2",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "other",
+        "label": "gamebanana.com",
+        "url": "https://gamebanana.com"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://gamebanana.com/mods/638373"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://disk.yandex.ru/d/maho7N460LRzPA"
+      }
+    ],
+    "published_at": "2026-03-20T19:42:50+03:00",
+    "publication_details": "✨ Niko Oneshot icons for Team Fortress 2\n\nМод заменяет все значки классов на значки Нико из игры Oneshot.\n\n📊 Информация: \nСтатус: релиз\nПлатформа: ALL\nVirusTotal: невозможно проверить файл.\n\n📌 Текущее состояние:\n— в мод можно поиграть\n— проект находится в готовом виде\n\n❓ Как установить мод?\n1. Распакуйте содержимое архива в папку \"Team Fortress 2\\tf\\custom\\\"\n2. Наслаждайтесь игрой.\n\n🔴Примечание: Визуальные моды, подобные этому, не работают в казуальных играх, или, по крайней мере, я не знаю, как заставить их работать без вмешательства.\n‼️Похоже, для работы ваших модов в казуальных играх используйте Casual Preloader[gamebanana.com], но я не гарантирую, что вы не получите VAC-бан",
+    "compatibility": null,
+    "images": [
+      "assets/covers/192-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-03-20T19:42:50+03:00"
+  },
+  {
+    "id": 193,
+    "title": "MalkMod (Minecraft)",
+    "category": "crossover_mod",
+    "description": "Соберите желтую руду из аду, чтобы создать предметы из OneShot!\nПодробнее...",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "релиз",
+    "platforms": "PC",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "oneshot"
+    ],
+    "links": [
+      {
+        "type": "other",
+        "label": "Подробнее... · Ссылка на мод",
+        "url": "https://modrinth.com/mod/malkmod"
+      },
+      {
+        "type": "security_report",
+        "label": "OK.",
+        "url": "https://www.virustotal.com/gui/file-analysis/MjZjNTg5NzljYzllZjdlNjE3ZmM4MzBkNzU0ZjkxMGQ6MTc3NDExOTIwNg=="
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://disk.yandex.ru/d/HVUfSqPA3BoWOA"
+      }
+    ],
+    "published_at": "2026-03-21T21:54:08+03:00",
+    "publication_details": "✨ MalkMod (Minecraft)\n\nСоберите желтую руду из аду, чтобы создать предметы из OneShot! \nПодробнее...\n\n📊 Информация: \nСтатус: релиз\nПлатформа: PC\nVirusTotal: OK.\n\n📌 Текущее состояние:\n— в мод можно поиграть\n— проект находится в готовом виде",
+    "compatibility": null,
+    "images": [
+      "assets/covers/193-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-03-21T21:54:08+03:00"
+  },
+  {
+    "id": 195,
+    "title": "Все аддоны OneShot на Workshop (Garry's Mod)",
+    "category": "crossover_mod",
+    "description": "Все аддоны по игре OneShot для Garry's Mod.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": null,
+    "platforms": null,
+    "language": null,
+    "engine": null,
+    "tags": [
+      "oneshot",
+      "mods"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на моды",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2963503679"
+      }
+    ],
+    "published_at": "2026-03-23T13:41:49+03:00",
+    "publication_details": "✨ Все аддоны OneShot на Workshop (Garry's Mod)\n\nВсе аддоны по игре OneShot для Garry's Mod.",
+    "compatibility": null,
+    "images": [
+      "assets/covers/195-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-03-23T13:41:49+03:00"
+  },
+  {
+    "id": 196,
+    "title": "OneShot: The Yakuza Collection",
+    "category": "crossover_mod",
+    "description": "Переносит Нико из OneShot в Yakuza 0. Включает Мировую Машину.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "релиз.",
+    "platforms": "Windows",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "oneshot"
+    ],
+    "links": [
+      {
+        "type": "other",
+        "label": "мод-лоадер",
+        "url": "https://www.nexusmods.com/site/mods/743?tab=description"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://www.nexusmods.com/yakuza0/mods/1106?tab=files"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://disk.yandex.ru/d/HUsCq_kli09eqg"
+      }
+    ],
+    "published_at": "2026-03-24T13:22:10+03:00",
+    "publication_details": "✨ OneShot: The Yakuza Collection\n\nПереносит Нико из OneShot в Yakuza 0. Включает Мировую Машину.\n\n📊 Информация:\nСтатус: релиз.\nПлатформа: Windows\nVirusTotal: невозможно проверить файл.\n\n📌 Текущее состояние:\n— в проект можно поиграть\n— проект находится в готовом виде\n\n❓ Как установить мод?\nТребуется мод-лоадер.",
+    "compatibility": null,
+    "images": [
+      "assets/covers/196-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-03-24T13:22:10+03:00"
+  },
+  {
+    "id": 197,
+    "title": "OneShot Linux Patch",
+    "category": "modding_tool_or_patch",
+    "description": "Известно, что Linux-версия OneShot не запускается из-за устаревших библиотек. Этот патч должен исправить проблему, но обратите внимание, что его работа на всех дистрибутивах не гарантируется.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "релиз",
+    "platforms": "PC (Linux)",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "PatchOrFix"
+    ],
+    "links": [
+      {
+        "type": "other",
+        "label": "journal.sh",
+        "url": "https://journal.sh"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://disk.yandex.ru/d/cccZcdrZVa3L1Q"
+      }
+    ],
+    "published_at": "2026-03-26T12:52:54+03:00",
+    "publication_details": "✨ OneShot Linux Patch\n\nИзвестно, что Linux-версия OneShot не запускается из-за устаревших библиотек. Этот патч должен исправить проблему, но обратите внимание, что его работа на всех дистрибутивах не гарантируется.\n\n📊 Информация: \nСтатус: релиз\nПлатформа: PC (Linux)\nVirusTotal: невозможно проверить файл.\n\n📌 Текущее состояние:\n— Успешно проверено на Linux Mint, Ubuntu, Fedora\n\n🗣️ Примечание:\nВозможно, придётся выбрать режим совместимости Proton Hotfix, Proton Experimental.\n\n❓ Как установить патч?\nПоместите оба прикреплённых файла в папку с игрой (по умолчанию ~/.local/share/Steam/steamapps/common/OneShot). Удалите файл librt.so.1. Запустите fix_libs.sh. Это сделает две вещи: создаст резервную копию набора библиотек, поставляемых с игрой, и заменит все библиотеки версиями, предоставленными системой. Возможно, вам потребуется добавить LD_LIBRARY_PATH=\"/usr/lib/i386-linux-gnu/\" в параметры запуска Steam. Неизвестно, действительно ли это необходимо. Запустите игру через Steam.\nКак только вы дойдёте до момента, когда вам понадобится использовать программу Clover, используйте вместо неё journal.sh.",
+    "compatibility": null,
+    "images": [
+      "assets/covers/197-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-03-26T12:52:54+03:00"
+  },
+  {
+    "id": 198,
+    "title": "One Shot Rewind",
+    "category": "fan_game",
+    "description": "Это фан-игра, сделанная за 26 часов, поэтому она действительно очень короткая.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "в разработке / демо",
+    "platforms": "Windows (фан-игра на движке Unity)",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "FunGames"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "OK.",
+        "url": "https://www.virustotal.com/gui/file/9ae207d386dd13585bee8fae75e1ef2705b5edb6b30977d65c5497448d9f45cc"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на фан-игру",
+        "url": "https://codenameglassy.itch.io/one-shot-rewind-fangame-brackeys-game-jam-4"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://disk.yandex.ru/d/mZ4n-gIcVng-SQ"
+      }
+    ],
+    "published_at": "2026-03-27T19:16:55+03:00",
+    "publication_details": "✨ One Shot Rewind\n\nЭто фан-игра, сделанная за 26 часов, поэтому она действительно очень короткая.\n\n📊 Информация:\nСтатус: в разработке / демо\nЯзык: англ.\nПлатформа: Windows (фан-игра на движке Unity)\nVirusTotal: OK.\n\n📌 Текущее состояние:\n— в игру можно поиграть\n— проект находится в сыром виде\n— история не завершена\n\n🍞 Отдельное спасибо: @Pokolega",
+    "compatibility": null,
+    "images": [
+      "assets/covers/198-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-03-27T19:16:55+03:00"
+  },
+  {
+    "id": 199,
+    "title": "Niko and the Adventures of Child Labor!",
+    "category": "crossover_mod",
+    "description": "Мод добавляет в игру Нико.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "в разработке / релиз",
+    "platforms": "Windows, Linux (Lutris), Android (Winlator).",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "1",
+      "2",
+      "OneShot",
+      "Files"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на игру",
+        "url": "https://gamejolt.com/games/frickbears3/930477"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://disk.yandex.ru/d/ZjBW_6GHy20Nug"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://gamebanana.com/mods/660955"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://disk.yandex.ru/d/aIBBmrBWVca-aA"
+      }
+    ],
+    "published_at": "2026-03-30T21:00:22+03:00",
+    "publication_details": "✨ Niko and the Adventures of Child Labor!\n\nМод добавляет в игру Нико.\n\n📊 Информация:\nСтатус: в разработке / релиз\nЯзык: англ.\nПлатформа: Windows, Linux (Lutris), Android (Winlator).\nVirusTotal: OK.\n\n❓ Как установить мод?\nИщите папку «AppData/Local/Frickbears3» — найдите в ней папку с названием «addons», если её нет, создайте.",
+    "compatibility": null,
+    "images": [
+      "assets/covers/199-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-03-30T21:00:22+03:00"
+  },
+  {
+    "id": 214,
+    "title": "OneShot 2 REAL!",
+    "category": "fan_game",
+    "description": "ONESHOT 2!!!!!!!!",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "релиз.",
+    "platforms": "Windows, Linux (Lutris), Android (Winlator)",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "с1апреля"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "OK.",
+        "url": "https://www.virustotal.com/gui/file/8a96ab1a716f983d5f19c197483e8fa46233d113fb5b5c4e3b80a24c4b571f30?nocache=1"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на игру",
+        "url": "https://zackcraft64.itch.io/oneshot-2-real"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://disk.yandex.ru/d/ussHAx5MvUGixA"
+      }
+    ],
+    "published_at": "2026-04-02T14:50:18+03:00",
+    "publication_details": "✨ OneShot 2 REAL!\n\nONESHOT 2!!!!!!!!\n\n📊 Информация: \nСтатус: релиз.\nЯзык: англ.\nПлатформа: Windows, Linux (Lutris), Android (Winlator)\nVirusTotal: OK.\n\n📌 Текущее состояние:\n— в игру можно поиграть\n— проект находится в готовом виде\n— история завершена",
+    "compatibility": null,
+    "images": [
+      "assets/covers/214-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-04-02T14:50:18+03:00"
+  },
+  {
+    "id": 216,
+    "title": "OneShot Freeware(Xbox 360 Windows Edition)",
+    "category": "fan_game",
+    "description": "Встречайте! Ремейк OneShot Freeware для Windows!🪟",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "демо/в разработке",
+    "platforms": "Windows, Linux (Lutris/Bottle), Android (Winlator)",
+    "language": "рус.",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "FanGames"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "False Detected.",
+        "url": "https://www.virustotal.com/gui/file/b73601b136debfa272a2317848d0342edce86d6150ab05b653798f9e10bb5e5a"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на игру",
+        "url": "https://local-function.itch.io/oneshot-freeware-windows-editionrus-ty"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://disk.yandex.ru/d/818fefX5YVJkOA"
+      }
+    ],
+    "published_at": "2026-04-04T15:23:15+03:00",
+    "publication_details": "✨ OneShot Freeware(Xbox 360 Windows Edition) \n\nВстречайте! Ремейк OneShot Freeware для Windows!🪟\n\n📊 Информация: \nСтатус: демо/в разработке\nЯзык: рус.\nПлатформа: Windows, Linux (Lutris/Bottle), Android (Winlator)\nVirusTotal: False Detected.\n\n📌 Текущее состояние:\n— в игру можно поиграть\n— проект находится в cыром виде\n— история не завершена",
+    "compatibility": null,
+    "images": [
+      "assets/covers/216-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-04-04T15:23:15+03:00"
+  },
+  {
+    "id": 221,
+    "title": "Oneshot.exe",
+    "category": "fan_game",
+    "description": "Буквально OneShot.exe",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "релиз/бета",
+    "platforms": "Windows, Linux (Lutris/Bottle), Android (Winlator)",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "FanGames"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "OK.",
+        "url": "https://www.virustotal.com/gui/file/0dd3d9148bc4c6bebe063b28aad6788d331f1909e3f7d8921514b9fb3bb6a3cc"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на игру",
+        "url": "https://gamejolt.com/games/mygift/1056105"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://disk.yandex.ru/d/fhpU9jODeHrfEA"
+      }
+    ],
+    "published_at": "2026-04-10T14:52:55+03:00",
+    "publication_details": "✨ Oneshot.exe\n\nБуквально OneShot.exe\n\n📊 Информация: \nСтатус: релиз/бета\nЯзык: англ.\nПлатформа: Windows, Linux (Lutris/Bottle), Android (Winlator)\nVirusTotal: OK.\n\n📌 Текущее состояние:\n— в игру можно поиграть\n— проект находится в cыром виде\n— история не завершена",
+    "compatibility": null,
+    "images": [
+      "assets/covers/221-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-04-10T14:52:55+03:00"
+  },
+  {
+    "id": 223,
+    "title": "OneShot: World Machine Edition",
+    "category": "port_or_remake",
+    "description": "Мобильный порт OneShot:WME от команды @frightGPorts",
+    "version": null,
+    "author": "@frightGPorts",
+    "developer": null,
+    "team": null,
+    "status": "релиз",
+    "platforms": "Android",
+    "language": "англ, рус.",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Other"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "OK.",
+        "url": "https://www.virustotal.com/gui/file/ed25c4679aa59056a35cd976d000b1146197bc85dcafeacf1273ef0a4f376b33/summary"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://disk.yandex.ru/d/IgDvWyb6BTkkLw"
+      }
+    ],
+    "published_at": "2026-04-13T19:48:25+03:00",
+    "updates": [
+      {
+        "version": "3.2_dp",
+        "filename": "OneShot WME Android by frightG Team v3.2_dp.apk",
+        "note": "Обновление. Тестовый ключ; файл APK не включён в экспорт.",
+        "date": "2026-05-16T23:01:57+03:00"
+      }
+    ],
+    "publication_details": "✨ OneShot: World Machine Edition\n\nМобильный порт OneShot:WME от команды @frightGPorts\n\n📊 Информация: \nСтатус: релиз\nЯзык: англ, рус.\nПлатформа: Android\nVirusTotal: OK. ⚠️ Запрашивает доступ к микрофону.\n\n📌 Текущее состояние:\n— в игру можно поиграть\n— проект находится в готовом виде\n— история завершена",
+    "compatibility": null,
+    "images": [
+      "assets/covers/223-1.jpg"
+    ],
+    "updated_at": "2026-05-16T23:01:57+03:00"
+  },
+  {
+    "id": 224,
+    "title": "Team Fortress 2 Classic — живая реакция Нико",
+    "category": "crossover_mod",
+    "description": "Live Niko Reaction 😐",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "релиз",
+    "platforms": "Windows, Linux.",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "TF2",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "OK.",
+        "url": "https://www.virustotal.com/gui/file/6f777d5ce0763bc2a27ee1b5bf6ddc0bfcf912377b8ffbfb8e3ce20d2cc6e066?nocache=1"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://gamebanana.com/mods/557995"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://disk.yandex.ru/d/JcyrsfgADlfiOA"
+      }
+    ],
+    "published_at": "2026-04-27T22:32:09+03:00",
+    "publication_details": "✨ Team Fortress 2 Classic — живая реакция Нико\n\nLive Niko Reaction 😐\n\n📊 Информация: \nСтатус: релиз\nПлатформа: Windows, Linux.\nVirusTotal: OK.\n\n📌 Текущее состояние:\n— в мод можно поиграть\n— проект находится в готовом виде",
+    "compatibility": null,
+    "images": [
+      "assets/covers/224-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-04-27T22:32:09+03:00"
+  },
+  {
+    "id": 225,
+    "title": "OneShot Custom Player Model (Minecraft)",
+    "category": "crossover_mod",
+    "description": "Заменяет модельку игрока на Нико.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "релиз",
+    "platforms": "Windows, Linux, Android",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Minecraft",
+      "Models"
+    ],
+    "links": [
+      {
+        "type": "other",
+        "label": "мод",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/custom-player-models"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://disk.yandex.ru/d/xPmnTyKeScmquw"
+      }
+    ],
+    "published_at": "2026-04-28T10:57:00+03:00",
+    "publication_details": "✨ OneShot Custom Player Model (Minecraft)\n\nЗаменяет модельку игрока на Нико.\n\n📊 Информация: \nСтатус: релиз\nПлатформа: Windows, Linux, Android\nVirusTotal: невозможно проверить файл.\n\n📌 Текущее состояние:\n— проект находится в готовом виде\n\n❓ Как установить модель?\nТребуется мод",
+    "compatibility": null,
+    "images": [],
+    "updates": [],
+    "updated_at": "2026-04-28T10:57:00+03:00"
+  },
+  {
+    "id": 232,
+    "title": "TuxShot - Linux fixes for OneShot",
+    "category": "modding_tool_or_patch",
+    "description": "Ещё один фикс на OneShot для систем на Linux",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": null,
+    "platforms": "Linux",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "PatchOrFix"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "OK.",
+        "url": "https://www.virustotal.com/gui/file/0c43c676a039edcabd60775f1b74232130e84222c0ac77bbbe595430844ecb73?nocache=1"
+      },
+      {
+        "type": "download",
+        "label": "Скачать фикс",
+        "url": "https://github.com/tohs1/tuxshot"
+      }
+    ],
+    "published_at": "2026-04-29T07:31:44+03:00",
+    "publication_details": "✨ TuxShot - Linux fixes for OneShot\n\nЕщё один фикс на OneShot для систем на Linux\n\n📊 Информация: \nПлатформа: Linux\nVirusTotal: OK.",
+    "compatibility": null,
+    "images": [
+      "assets/covers/232-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-04-29T07:31:44+03:00"
+  },
+  {
+    "id": 233,
+    "title": "OneShot Anti-Piracy",
+    "category": "fan_game",
+    "description": "Никогда не пирать OneShot!!!",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "релиз",
+    "platforms": "Windows, Linux.",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "FunGames"
+    ],
+    "links": [
+      {
+        "type": "video",
+        "label": "Никогда не пирать OneShot!!!",
+        "url": "https://www.youtube.com/watch?v=xzUCAwf_Q_o"
+      },
+      {
+        "type": "security_report",
+        "label": "OK.",
+        "url": "https://www.virustotal.com/gui/file/d0ae0f7811d4786182eb63ddfc9873a07389e2a9a72b5e351e94c72f8b0bca22"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на игру",
+        "url": "https://gamejolt.com/games/oneshotantipiracy/1065793"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://disk.yandex.ru/d/xif_YRUoZYq4zg"
+      }
+    ],
+    "published_at": "2026-04-29T14:35:30+03:00",
+    "publication_details": "✨ OneShot Anti-Piracy\n\nНикогда не пирать OneShot!!!\n\n📊 Информация: \nСтатус: релиз\nЯзык: англ.\nПлатформа: Windows, Linux.\nVirusTotal: OK.\n\n📌 Текущее состояние:\n— в игру можно поиграть\n— проект находится в готовом виде\n— история завершена",
+    "compatibility": null,
+    "images": [
+      "assets/covers/233-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-04-29T14:35:30+03:00"
+  },
+  {
+    "id": 241,
+    "title": "OneFunk [the update]",
+    "category": "crossover_mod",
+    "description": "Основанный на игре OneShot, сражайтесь против Нико и других, когда вы путешествуете по регионам мира и спасаете их от темноты.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "в разработке",
+    "platforms": "Windows, Linux",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "FNF",
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "OK.",
+        "url": "https://www.virustotal.com/gui/file/8eb4068a7d965485cfcf091ae7afc1f55b5bff81fa6d3f8737fc35091ae32aac?nocache=1"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на игру",
+        "url": "https://gamejolt.com/games/onefunk/820508"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://disk.yandex.ru/d/vOYNKeI_QohREg"
+      }
+    ],
+    "published_at": "2026-05-01T12:28:57+03:00",
+    "publication_details": "✨ OneFunk [the update]\n\nОснованный на игре OneShot, сражайтесь против Нико и других, когда вы путешествуете по регионам мира и спасаете их от темноты.\n\n📊 Информация: \nСтатус: в разработке\nЯзык: англ.\nПлатформа: Windows, Linux\nVirusTotal: OK.\n\n📌 Текущее состояние:\n— в игру можно поиграть\n— проект находится в разработке",
+    "compatibility": null,
+    "images": [
+      "assets/covers/241-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-05-01T12:28:57+03:00"
+  },
+  {
+    "id": 253,
+    "title": "Restyled Niko (Oneshot Mod)",
+    "category": "oneshot_mod",
+    "description": "Мод OneShot, который стремится изменить спрайты Niko.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "релиз",
+    "platforms": "Windows, Linux",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Art",
+      "Theme"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://gamejolt.com/games/Rniko/902397"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://disk.yandex.ru/d/YteoT5k1RKN8rA"
+      }
+    ],
+    "published_at": "2026-05-04T21:36:55+03:00",
+    "publication_details": "✨ Restyled Niko (Oneshot Mod)\n\nМод OneShot, который стремится изменить спрайты Niko.\n\n📊 Информация: \nСтатус: релиз\nПлатформа: Windows, Linux\n\n📌 Текущее состояние:\n— проект находится в готовом виде",
+    "compatibility": null,
+    "images": [
+      "assets/covers/253-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-05-04T21:36:55+03:00"
+  },
+  {
+    "id": 255,
+    "title": "Deadlock - NikoRem V1",
+    "category": "crossover_mod",
+    "description": "Полная переработка персонажа.",
+    "version": "V1",
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "в разработке/релиз",
+    "platforms": "Windows, Linux",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Other"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "OK.",
+        "url": "https://www.virustotal.com/gui/file/52d84426ad925ac10e3979e0839b6657347f1df4c011ce005d078ea57b2f9a72"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://gamebanana.com/mods/667746"
+      }
+    ],
+    "published_at": "2026-05-05T08:58:12+03:00",
+    "publication_details": "✨ Deadlock - NikoRem V1\n\nПолная переработка персонажа.\n\n📊 Информация: \nСтатус: в разработке/релиз\nПлатформа: Windows, Linux\nVirusTotal: OK.\n\n📌 Текущее состояние:\n— в мод можно поиграть\n— проект находится в разработке",
+    "compatibility": null,
+    "images": [
+      "assets/covers/255-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-05-05T08:58:12+03:00"
+  },
+  {
+    "id": 258,
+    "title": "Niko Mod for Sonic Racing: CrossWorlds",
+    "category": "crossover_mod",
+    "description": "Мод который заменяет модельку Тейлза на Нико.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "релиз",
+    "platforms": "Windows",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Sonic",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://gamebanana.com/mods/622736"
+      }
+    ],
+    "published_at": "2026-05-07T17:02:20+03:00",
+    "publication_details": "✨ Niko Mod for Sonic Racing: CrossWorlds\n\nМод который заменяет модельку Тейлза на Нико.\n\n📊 Информация: \nСтатус: релиз\nПлатформа: Windows\n\n📌 Текущее состояние:\n— проект находится в готовом виде",
+    "compatibility": null,
+    "images": [
+      "assets/covers/258-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-05-07T17:02:20+03:00"
+  },
+  {
+    "id": 263,
+    "title": "ONETALE: A Oneshot mod for Undertale",
+    "category": "crossover_mod",
+    "description": "ONETALE — это по сути «А что если?» Сценарий. А что, если бы гора Эботт находилась в мире Нико, недалеко от его деревни?",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "релиз",
+    "platforms": "Windows, Linux.",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Undertale",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "OK.",
+        "url": "https://www.virustotal.com/gui/file/fe2e1e061038ad926d251e675f5d424fe2c874d8f37c5d26b6acaba8f4900348/detection"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на игру",
+        "url": "https://gamejolt.com/games/Onetale/726821"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://disk.yandex.ru/d/hgFYzykoDTpVDw"
+      }
+    ],
+    "published_at": "2026-05-10T09:02:28+03:00",
+    "publication_details": "✨ ONETALE: A Oneshot mod for Undertale\n\nONETALE — это по сути «А что если?» Сценарий. А что, если бы гора Эботт находилась в мире Нико, недалеко от его деревни?\n\n📊 Информация: \nСтатус: релиз\nЯзык: англ.\nПлатформа: Windows, Linux.\nVirusTotal: OK.\n\n📌 Текущее состояние:\n— в игру можно поиграть\n— проект находится в готовом виде\n— история завершена",
+    "compatibility": null,
+    "images": [
+      "assets/covers/263-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-05-10T09:02:28+03:00"
+  },
+  {
+    "id": 266,
+    "title": "ONETALE: A Oneshot mod for Undertale (Android version)",
+    "category": "crossover_mod",
+    "description": "ONETALE — это по сути «А что если?» Сценарий. А что, если бы гора Эботт находилась в мире Нико, недалеко от их деревни?",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "релиз",
+    "platforms": "Android.",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Undertale",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "False detected.",
+        "url": "http://www.virustotal.com/gui/file/7aef47c08eb53869081635028e8cd11f08346d280e0248a5b68da3b344d1a6e8?nocache=1"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://disk.yandex.ru/d/G7Pf8ICWh724qQ"
+      }
+    ],
+    "published_at": "2026-05-11T23:20:14+03:00",
+    "publication_details": "✨ ONETALE: A Oneshot mod for Undertale (Android version)\n\nONETALE — это по сути «А что если?» Сценарий. А что, если бы гора Эботт находилась в мире Нико, недалеко от их деревни?\n\n📊 Информация: \nСтатус: релиз\nЯзык: англ.\nПлатформа: Android.\nVirusTotal: False detected.\n\n📌 Текущее состояние:\n— в игру можно поиграть\n— проект находится в готовом виде\n— история завершена",
+    "compatibility": null,
+    "images": [
+      "assets/covers/263-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-05-11T23:20:14+03:00"
+  },
+  {
+    "id": 267,
+    "title": "Solstice Funkin' VS The World Machine",
+    "category": "crossover_mod",
+    "description": "Вы сталкиваетесь... с самим собой? О, ладно, это просто программа, которая использует ваше изображение, чтобы петь вместе с вами. Может быть, она напугана?",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "релиз",
+    "platforms": "Windows, Linux, Android.",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "FNF",
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "OK.",
+        "url": "https://www.virustotal.com/gui/file/4d87cbdcbb95958e3bf88495e3da24220921de4d4f460ef4a55dc4120bc79917/detection"
+      },
+      {
+        "type": "other",
+        "label": "Psych Engine 1.0.4",
+        "url": "https://gamebanana.com/mods/309789"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на игру",
+        "url": "https://gamebanana.com/mods/611680"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://disk.yandex.ru/d/obGHdnDOKF719w"
+      }
+    ],
+    "published_at": "2026-05-12T09:03:47+03:00",
+    "publication_details": "✨ Solstice Funkin' VS The World Machine\n\nВы сталкиваетесь... с самим собой? О, ладно, это просто программа, которая использует ваше изображение, чтобы петь вместе с вами. Может быть, она напугана?\n\n📊 Информация: \nСтатус: релиз\nЯзык: англ.\nПлатформа: Windows, Linux, Android.\nVirusTotal: OK.\n\n📌 Текущее состояние:\n— в игру можно поиграть\n— проект находится в готовом виде\n— история завершена\n\n❓ Как установить мод?\nТребуется Psych Engine 1.0.4.\nИзвлечь все файлы архива solstice_funkin.rar с заменой в папку PsychEngine/mods/. (Поправьте меня если что-то не так.)",
+    "compatibility": null,
+    "images": [
+      "assets/covers/267-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-05-12T09:03:47+03:00"
+  },
+  {
+    "id": 273,
+    "title": "vs niko or something idk",
+    "category": "crossover_mod",
+    "description": "ИГРАТЬ В ЭТО СЕЙЧАС ЖЕ!!!!!!!!!!!!!\n(Описание сделано разработчиком 😐)",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "релиз/заброшен",
+    "platforms": "Windows, Linux, Android.",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Games"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "OK.",
+        "url": "https://www.virustotal.com/gui/file/4fe31730891b7a655442e13aa219dc4dc71e13f8d8b9683f526244739933eca7"
+      },
+      {
+        "type": "other",
+        "label": "Psych Engine 1.0.4",
+        "url": "https://gamebanana.com/mods/309789"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на игру",
+        "url": "https://gamebanana.com/mods/444891"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://disk.yandex.ru/d/gwml96d7iC0JRA"
+      }
+    ],
+    "published_at": "2026-05-14T18:14:27+03:00",
+    "publication_details": "✨ vs niko or something idk\n\nИГРАТЬ В ЭТО СЕЙЧАС ЖЕ!!!!!!!!!!!!! \n(Описание сделано разработчиком 😐)\n\n📊 Информация: \nСтатус: релиз/заброшен\nЯзык: англ.\nПлатформа: Windows, Linux, Android.\nVirusTotal: OK.\n\n📌 Текущее состояние:\n— в игру можно поиграть\n— проект находится в готовом виде\n\n❓ Как установить мод?\nТребуется Psych Engine 1.0.4.\nИзвлечь все файлы архива с заменой в папку PsychEngine/mods/. (Поправьте меня, если что-то не так.)",
+    "compatibility": null,
+    "images": [
+      "assets/covers/273-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-05-14T18:14:27+03:00"
+  },
+  {
+    "id": 282,
+    "title": "Minesweeper OneShot Edition",
+    "category": "fan_game",
+    "description": "Нико стала сапёром!!!\n\nПомните классическую игру «Сапер»? А теперь представьте, что она оказалась внутри мировой машины. Это уже не просто логическая игра — это миссия по защите Нико и исследованию мира, вдохновлённого игрой OneShot.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "релиз",
+    "platforms": "Windows",
+    "language": "англ, рус.",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Games"
+    ],
+    "links": [
+      {
+        "type": "video",
+        "label": "Нико стала сапёром!!!",
+        "url": "https://youtu.be/FHM1K06povs?si=G9RAtAdPHSKAePyE"
+      },
+      {
+        "type": "security_report",
+        "label": "OK.",
+        "url": "https://www.virustotal.com/gui/file/dbc0a62a5a17509e790d06422ee84281862a19d3d8e749196441e0f30b0dcb93"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на игру",
+        "url": "https://timofy09.itch.io/minesweeper-oneshot-edition"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://drive.google.com/file/d/10phdxqMt7iQAh0R1ufbZGxsSLZ0mCWBx/view?usp=sharing"
+      }
+    ],
+    "published_at": "2026-05-16T09:53:53+03:00",
+    "publication_details": "✨ Minesweeper OneShot Edition\n\nНико стала сапёром!!! \n\nПомните классическую игру «Сапер»? А теперь представьте, что она оказалась внутри мировой машины. Это уже не просто логическая игра — это миссия по защите Нико и исследованию мира, вдохновлённого игрой OneShot.\n\n📊 Информация: \nСтатус: релиз\nЯзык: англ, рус.\nПлатформа: Windows\nVirusTotal: OK.\n\n📌 Текущее состояние:\n— в игру можно поиграть\n— проект находится в готовом виде",
+    "compatibility": null,
+    "images": [
+      "assets/covers/282-1.jpg"
+    ],
+    "updates": [
+      {
+        "version": "1.3.0",
+        "date": "2026-06-11T01:53:07+03:00",
+        "note": "Повторная публикация: Minesweeper OneShot Edition v1.3.0",
+        "relatedPublication": true
+      }
+    ],
+    "updated_at": "2026-06-11T01:53:07+03:00",
+    "related_ids": [
+      326
+    ]
+  },
+  {
+    "id": 283,
+    "title": "Minecraft - World Machine UI",
+    "category": "crossover_mod",
+    "description": "Ресурс пак, который изменяет интерфейс Minecraft в стиле World Machine.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "релиз",
+    "platforms": "Windows, Linux, Android.",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Minecraft",
+      "RP"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на ресурс пак",
+        "url": "https://modrinth.com/resourcepack/twm-ui?version=1.21.6"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://disk.yandex.ru/d/87Y27YjVS58D4Q"
+      }
+    ],
+    "published_at": "2026-05-16T10:10:48+03:00",
+    "publication_details": "✨ Minecraft - World Machine UI\n\nРесурс пак, который изменяет интерфейс Minecraft в стиле World Machine.\n\n📊 Информация:\nСтатус: релиз\nПлатформа: Windows, Linux, Android.\nVirusTotal: Чисто, обычная замена текстур.\n\n📌 Текущее состояние:\n— с ресурс паком можно поиграть\n— проект находится в готовом виде",
+    "compatibility": null,
+    "images": [
+      "assets/covers/283-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-05-16T10:10:48+03:00"
+  },
+  {
+    "id": 290,
+    "title": "[Lost In The Machine]",
+    "category": "crossover_mod",
+    "description": "Трейлер\n\nМодификация на Friday Night Funkin, в которой вам предстоит пройти приключение Нико в виде рэп-баттлов\nМод добавляет 7 новых песен, меняет бойфренда на Игрока и периодически даёт поиграть за Нико",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "релиз",
+    "platforms": "Windows",
+    "language": "англ",
+    "engine": null,
+    "tags": [
+      "FNF",
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "video",
+        "label": "Трейлер",
+        "url": "https://youtu.be/-ZyrfSUi1AA?si=bmrcOmdGFbyCC6nl"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://gamebanana.com/mods/631414"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://drive.google.com/file/d/1hQsmd63h43QFsPE2RLE7wCjSd4_hPRkp/view?usp=sharing"
+      }
+    ],
+    "published_at": "2026-05-18T06:54:59+03:00",
+    "publication_details": "✨ [Lost In The Machine]\n\nТрейлер\n\nМодификация на Friday Night Funkin, в которой вам предстоит пройти приключение Нико в виде рэп-баттлов\nМод добавляет 7 новых песен, меняет бойфренда на Игрока и периодически даёт поиграть за Нико\n\n📊 Информация: \nСтатус: релиз\nЯзык: англ\nПлатформа: Windows\n\n📌 Текущее состояние:\n— в мод можно поиграть\n— проект готов, но планируется обновление с новыми песнями",
+    "compatibility": null,
+    "images": [
+      "assets/covers/290-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-05-18T06:54:59+03:00"
+  },
+  {
+    "id": 297,
+    "title": "Minecraft - OneMine - A OneShot themed resource pack",
+    "category": "crossover_mod",
+    "description": "Ресурс пак который меняет интерфейс Minecraft под стиль OneShot.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "релиз",
+    "platforms": "Windows, Linux, Android.",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Minecraft",
+      "Theme",
+      "RP"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на ресурс пак",
+        "url": "https://modrinth.com/resourcepack/onemine"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://disk.yandex.ru/d/mPLa90TAa_fyrg"
+      }
+    ],
+    "published_at": "2026-05-20T12:32:46+03:00",
+    "publication_details": "✨ Minecraft - OneMine - A OneShot themed resource pack\n\nРесурс пак который меняет интерфейс Minecraft под стиль OneShot.\n\n📊Информация:\nСтатус: релиз\nПлатформа: Windows, Linux, Android.\nVirusTotal: Чисто, обычная замена текстур.\n\n📌 Текущее состояние:\n— с ресурс паком можно поиграть\n— проект находится в готовом виде",
+    "compatibility": null,
+    "images": [
+      "assets/covers/297-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-05-20T12:32:46+03:00"
+  },
+  {
+    "id": 300,
+    "title": "Real Chronicles",
+    "category": "fan_game",
+    "description": "💡🥞Фан игры по OneShot это что то\n\nReal Chronicles — это необычная РПГ, вдохновлённая EarthBound, действие которой происходит 8 декабря 2022 года. Вы играете за Нико - молодую бывшую мессию, которая больше всего на свете хочет лично посмотреть церемонию Game Awards 2022. Однако этот план срывается, когда Джеффри Престон Безос, генеральный директор Amazon, захватывает театр Michaelsoft, пытаясь сорвать мероприятие в рамках более сложного плана...",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "релиз",
+    "platforms": "Windows",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Games"
+    ],
+    "links": [
+      {
+        "type": "video",
+        "label": "💡🥞Фан игры по OneShot это что то",
+        "url": "https://youtu.be/S0Fm8AlWyLI?si=YIS7X-N6RsbTeb01&t=1302"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на игру",
+        "url": "https://gamejolt.com/games/realchronicles/761605"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://drive.google.com/file/d/13thwHSXJjtMqMuSXZs4BfkoG0kMACMwz/view?usp=sharing"
+      }
+    ],
+    "published_at": "2026-05-21T09:51:39+03:00",
+    "publication_details": "✨ Real Chronicles\n\n💡🥞Фан игры по OneShot это что то\n\nReal Chronicles — это необычная РПГ, вдохновлённая EarthBound, действие которой происходит 8 декабря 2022 года. Вы играете за Нико - молодую бывшую мессию, которая больше всего на свете хочет лично посмотреть церемонию Game Awards 2022. Однако этот план срывается, когда Джеффри Престон Безос, генеральный директор Amazon, захватывает театр Michaelsoft, пытаясь сорвать мероприятие в рамках более сложного плана...\n\n📊 Информация: \nСтатус: релиз\nЯзык: англ.\nПлатформа: Windows\n\n📌 Текущее состояние:\n— в игру можно поиграть\n— проект находится в готовом виде",
+    "compatibility": null,
+    "images": [
+      "assets/covers/300-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-05-21T09:51:39+03:00"
+  },
+  {
+    "id": 302,
+    "title": "Real Chronicles Interlude",
+    "category": "fan_game",
+    "description": "Игра является небольшим послесловием после первой части\nСобытия разворачиваются сразу после победы над Безосом. Нико, Марио и Винни снова собираются вместе для захватывающего приключения, где они сидят на крыше, едят мороженое, размышляют о прошедшем дне и смотрят в будущее",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "релиз",
+    "platforms": "Windows",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Games"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на игру",
+        "url": "https://gamejolt.com/games/realchroniclesinterlude/1001203"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://drive.google.com/file/d/15Zz_fTv0vQu63G5fuZAk3VknEtzWxWns/view?usp=sharing"
+      }
+    ],
+    "published_at": "2026-05-24T09:38:18+03:00",
+    "publication_details": "✨ Real Chronicles Interlude\n\nИгра является небольшим послесловием после первой части\nСобытия разворачиваются сразу после победы над Безосом. Нико, Марио и Винни снова собираются вместе для захватывающего приключения, где они сидят на крыше, едят мороженое, размышляют о прошедшем дне и смотрят в будущее\n\n📊 Информация: \nСтатус: релиз\nЯзык: англ.\nПлатформа: Windows\n\n📌 Текущее состояние:\n— в игру можно поиграть\n— проект находится в готовом виде",
+    "compatibility": null,
+    "images": [
+      "assets/covers/302-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-05-24T09:38:18+03:00"
+  },
+  {
+    "id": 303,
+    "title": "Pizza Tower [ Niko Plush Mod Toppin]",
+    "category": "crossover_mod",
+    "description": "Плюшевый Нико в Pizza Tower.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "релиз",
+    "platforms": "Windows.",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Files"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "OK.",
+        "url": "https://www.virustotal.com/gui/file/b604d236fabb59296191cae6da77a377a20e3d23f8bc32762fdf86abe681793c/summary"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://gamejolt.com/games/PT-NIKOPLUSHTOPPINMOD/892419"
+      }
+    ],
+    "published_at": "2026-05-25T09:19:20+03:00",
+    "publication_details": "✨ Pizza Tower [ Niko Plush Mod Toppin]\n\nПлюшевый Нико в Pizza Tower. \n\n📊Информация:\nСтатус: релиз\nПлатформа: Windows. \nVirusTotal: OK.\n\n📌 Текущее состояние:\n— с модом можно поиграть\n— проект находится в готовом виде",
+    "compatibility": null,
+    "images": [
+      "assets/covers/303-1.jpg"
+    ],
+    "updates": [
+      {
+        "version": null,
+        "date": "2026-05-29T12:39:15+03:00",
+        "note": "Повторная публикация: Pizza Tower [Niko Plush Mod Toppin]",
+        "relatedPublication": true
+      }
+    ],
+    "updated_at": "2026-05-29T12:39:15+03:00",
+    "related_ids": [
+      310
+    ]
+  },
+  {
+    "id": 307,
+    "title": "Re: Reel Chronicles",
+    "category": "fan_game",
+    "description": "Нико отправилась на рыбалку!!!\n\nФан игра во вселенной Real Chronicles, в которой вам в роли Нико предстоит стать рыбаком и накопить 1500$ чтобы пройти игру",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "релиз",
+    "platforms": "Windows",
+    "language": "англ.",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Games"
+    ],
+    "links": [
+      {
+        "type": "video",
+        "label": "Нико отправилась на рыбалку!!!",
+        "url": "https://youtu.be/3TaiczxEang?si=WOwuEo8QYGRQXNl5"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на игру",
+        "url": "https://gamejolt.com/games/rereelchronicles/886236"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://drive.google.com/file/d/1kjQSN1OcHC2AO906KHCvmYQ9kp8v7J7L/view?usp=sharing"
+      }
+    ],
+    "published_at": "2026-05-29T05:43:17+03:00",
+    "publication_details": "✨ Re: Reel Chronicles\n\n Нико отправилась на рыбалку!!!\n\nФан игра во вселенной Real Chronicles, в которой вам в роли Нико предстоит стать рыбаком и накопить 1500$ чтобы пройти игру\n\n📊 Информация: \nСтатус: релиз\nЯзык: англ.\nПлатформа: Windows\n\n📌 Текущее состояние:\n— в игру можно поиграть\n— проект находится в готовом виде",
+    "compatibility": null,
+    "images": [
+      "assets/covers/307-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-05-29T05:43:17+03:00"
+  },
+  {
+    "id": 310,
+    "title": "Pizza Tower [Niko Plush Mod Toppin]",
+    "category": "crossover_mod",
+    "description": "Плюшевый Нико из OneShot теперь заменяет топпинги в Pizza Tower!",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "Релиз (Готов к игре)",
+    "platforms": "Windows",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "PizzaTower",
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/file/b604d236fabb59296191cae6da77a377a20e3d23f8bc32762fdf86abe681793c/summary"
+      },
+      {
+        "type": "security_report",
+        "label": "Hybrid Analysis",
+        "url": "http://hybrid-analysis.com/sample/b604d236fabb59296191cae6da77a377a20e3d23f8bc32762fdf86abe681793c"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://gamejolt.com/games/PT-NIKOPLUSHTOPPINMOD/892419"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://drive.google.com/file/d/1BeHvaUc1eKbyE1nWm5DUataf5Ec3Tjkd/view?usp=sharing"
+      }
+    ],
+    "published_at": "2026-05-29T12:39:15+03:00",
+    "publication_details": "✨ Pizza Tower [Niko Plush Mod Toppin]\n\nПлюшевый Нико из OneShot теперь заменяет топпинги в Pizza Tower!\n\n📊 О моде:\n• Платформа: Windows \n• Статус: Релиз (Готов к игре) \n• Безопасность: VirusTotal | Hybrid Analysis (Чисто)",
+    "compatibility": null,
+    "images": [
+      "assets/covers/310-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-05-29T12:39:15+03:00",
+    "related_ids": [
+      303
+    ]
+  },
+  {
+    "id": 315,
+    "title": "Minecraft - Niko Plush Totem!",
+    "category": "crossover_mod",
+    "description": "Плюшевый Нико теперь заменяет тотем бессмертия в Minecraft!",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "Релиз (Готов к игре)",
+    "platforms": "ALL (Ресурс-пак)",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "Minecraft",
+      "OneShot",
+      "RP"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/file/c192ebee5145fa6dc2e13e151f3f7d1cbce70795816219af81f676dc5f82b21f/detection"
+      },
+      {
+        "type": "security_report",
+        "label": "Hybrid Analysis",
+        "url": "https://hybrid-analysis.com/sample/c192ebee5145fa6dc2e13e151f3f7d1cbce70795816219af81f676dc5f82b21f"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://modrinth.com/resourcepack/niko-plush-totem!?version=26.1.2"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://drive.google.com/file/d/12h4JcxkoZvXRnSHnVWEr5Vywgp5nVES0/view?usp=sharing"
+      }
+    ],
+    "published_at": "2026-05-29T20:18:05+03:00",
+    "publication_details": "✨ Minecraft - Niko Plush Totem!\n\nПлюшевый Нико теперь заменяет тотем бессмертия в Minecraft!\n\n📊 О моде:\n• Платформа: ALL (Ресурс-пак)\n• Статус: Релиз (Готов к игре) \n• Безопасность: VirusTotal | Hybrid Analysis (Чисто)",
+    "compatibility": null,
+    "images": [
+      "assets/covers/315-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-05-29T20:18:05+03:00"
+  },
+  {
+    "id": 316,
+    "title": "Niko skin for Boyfriend",
+    "category": "crossover_mod",
+    "description": "Меняет скин Бойфренда в Нико из OneShot.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "Релиз (Готов к игре)",
+    "platforms": "Windows, Linux.",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "FNF",
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/file-analysis/OTI5OGNmMzA5MTA0Y2U2NDVjOTU5YjZkM2YyZDc1MTQ6MTc4MDE2NzY5MA=="
+      },
+      {
+        "type": "security_report",
+        "label": "Hybrid Analysis",
+        "url": "https://hybrid-analysis.com/sample/78f4276a61049b0ba8d95d294f04cb13728aeda944be28e9ac13fc7073c01c7b"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://gamejolt.com/games/notacat/645739"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://drive.google.com/file/d/1zoZyu-AKB1v_FWt-3GW9X-Y3aBrg2993/view?usp=drivesdk"
+      }
+    ],
+    "published_at": "2026-05-30T22:11:48+03:00",
+    "publication_details": "✨ Niko skin for Boyfriend\n\nМеняет скин Бойфренда в Нико из OneShot.\n\n📊 О моде:\n• Платформа: Windows, Linux. \n• Статус: Релиз (Готов к игре) \n• Безопасность: VirusTotal | Hybrid Analysis (Чисто)",
+    "compatibility": null,
+    "images": [
+      "assets/covers/316-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-05-30T22:11:48+03:00"
+  },
+  {
+    "id": 318,
+    "title": "OneShot Randomizer",
+    "category": "oneshot_mod",
+    "description": "Не играйте в это. Я умоляю вас.",
+    "version": null,
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "Релиз (Готов к игре)",
+    "platforms": "Windows, Linux.",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/file/f749c7e9f21e045c4ae8b1db960a37cc3a7024c02cffbb3619983774b3c14771?nocache=1"
+      },
+      {
+        "type": "security_report",
+        "label": "Hybrid Analysis",
+        "url": "https://hybrid-analysis.com/sample/f749c7e9f21e045c4ae8b1db960a37cc3a7024c02cffbb3619983774b3c14771"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://gamejolt.com/games/osr/588695"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://drive.google.com/file/d/125LJ6MSCxT-7hCNdXXWcKYi3VDFxZhis/view?usp=drivesdk"
+      }
+    ],
+    "published_at": "2026-06-01T22:47:54+03:00",
+    "publication_details": "✨ OneShot Randomizer\n\nНе играйте в это. Я умоляю вас.\n\n📊 О моде:\n• Платформа: Windows, Linux. \n• Статус: Релиз (Готов к игре) \n• Безопасность: VirusTotal | Hybrid Analysis (Чисто)\n\n❓ Инструкция:\n\nМод не начнет рандомизацию сразу. Вам нужно запустить игру, сохранить и закрыть ее, включить все, что вы хотите включить в config.txt, и перезапустить игру.",
+    "compatibility": null,
+    "images": [
+      "assets/covers/318-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-06-01T22:47:54+03:00"
+  },
+  {
+    "id": 321,
+    "title": "OneShot: REMIX",
+    "category": "oneshot_mod",
+    "description": "Ваша миссия остается прежней: вы должны провести ребенка через загадочный мир с миссией восстановить его давно умершее солнце.\n\nОднако ваше новое вмешательство имело место непредвиденные последствия.",
+    "version": null,
+    "author": "John Anonymous",
+    "developer": null,
+    "team": null,
+    "status": "в разработке (Готов к игре)",
+    "platforms": "Windows",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/file-analysis/OGY2MzBhNTJkM2FmODRjMmFiOTdiNTMxMGE0MWJiMTk6MTc4MDkxMzc3Nw==/summary"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://johnanonymous.itch.io/oneshot-remix"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://drive.google.com/file/d/1GsZfbo-smRUrUZyRx7sWgIYFMBVt8XYL/view?usp=drivesdk"
+      }
+    ],
+    "published_at": "2026-06-08T13:21:42+03:00",
+    "publication_details": "✨ OneShot: REMIX\n\nВаша миссия остается прежней: вы должны провести ребенка через загадочный мир с миссией восстановить его давно умершее солнце.\n\nОднако ваше новое вмешательство имело место непредвиденные последствия.\n\n📊 О моде:\n• Автор: John Anonymous\n• Платформа: Windows\n• Статус: в разработке (Готов к игре) \n• Безопасность: VirusTotal | Hybrid Analysis (Чисто)\n\n❓ Инструкция:\nЗаменить все файлы в папке OneShot(2016 года, не WME)",
+    "compatibility": null,
+    "images": [
+      "assets/covers/321-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-06-08T13:21:42+03:00"
+  },
+  {
+    "id": 326,
+    "title": "Minesweeper OneShot Edition v1.3.0",
+    "category": "fan_game",
+    "description": "Фан игра в стиле «Сапёр», которая действительно ценит ваше время. Сделана для поклонников OneShot, но в неё может играть любой, кто любит логические игры, не воспринимающиеся как наказание.",
+    "version": "1.3.0",
+    "author": null,
+    "developer": null,
+    "team": null,
+    "status": "Релиз",
+    "platforms": "Windows",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Games"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "Hybrid Analysis",
+        "url": "https://hybrid-analysis.com/sample/3d8430325017ad7bf40472997b41a65a4bd4ea1be400e5ef6433145a61552977"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на игру",
+        "url": "https://timofy09.itch.io/minesweeper-oneshot-edition"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://drive.google.com/file/d/1VKUjidsXGvcB8mInvZlpf0kJhuisHWGL/view?usp=sharing"
+      }
+    ],
+    "published_at": "2026-06-11T01:53:07+03:00",
+    "publication_details": "✨ Minesweeper OneShot Edition v1.3.0\n\nФан игра в стиле «Сапёр», которая действительно ценит ваше время. Сделана для поклонников OneShot, но в неё может играть любой, кто любит логические игры, не воспринимающиеся как наказание.\n\n📊 О программе:\n• Платформа: Windows\n• Статус: Релиз\n• Безопасность: Hybrid Analysis (Чисто)\n\n❓ Что нового:\n- Добавлена Нико на роботе-пылесосе\n- Добавлены темы игрового поля \n- Добавлены пасхалки для разных событий (запуск поздно ночью, принудительное закрытие)\n- Безопасный старт (гарантированный 3x3)\n- Переработана система ресурсов во внедрённую",
+    "compatibility": null,
+    "images": [
+      "assets/covers/326-1.jpg"
+    ],
+    "updates": [
+      {
+        "version": "1.3.0",
+        "date": "2026-06-11T01:53:07+03:00",
+        "note": "- Добавлена Нико на роботе-пылесосе\n- Добавлены темы игрового поля \n- Добавлены пасхалки для разных событий (запуск поздно ночью, принудительное закрытие)\n- Безопасный старт (гарантированный 3x3)\n- Переработана система ресурсов во внедрённую"
+      }
+    ],
+    "updated_at": "2026-06-11T01:53:07+03:00",
+    "related_ids": [
+      282
+    ]
+  },
+  {
+    "id": 327,
+    "title": "Geometry Dash - OneShot Tp",
+    "category": "crossover_mod",
+    "description": "Текстур-пак в стиле OneShot для Geometry Dash.",
+    "version": null,
+    "author": "KetsuTT",
+    "developer": null,
+    "team": null,
+    "status": "в разработке/релиз (Готов к игре)",
+    "platforms": "Windows, Linux.",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "RP"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на текстур пак",
+        "url": "https://www.mediafire.com/file/nq0o940sleosrci/TEXTURE_PACK_NIKO_BY_KETSU_2.2081.zip/file"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://drive.google.com/file/d/1TAn50wn--ySSCc-OOpM7d6PXUilb5SIx/view?usp=drivesdk"
+      }
+    ],
+    "published_at": "2026-06-13T14:37:51+03:00",
+    "publication_details": "✨ Geometry Dash - OneShot Tp\n\nТекстур-пак в стиле OneShot для Geometry Dash. \n\n📊 О текстур-паке:\n• Автор: KetsuTT\n• Платформа: Windows, Linux. \n• Статус: в разработке/релиз (Готов к игре) \n• Безопасность: VirusTotal | Hybrid Analysis (Чисто, обычная замена текстур)\n• Взято из: \n\n❓ Примечание:\nДля версии 2.2081, необходим Geode (вроде)",
+    "compatibility": null,
+    "images": [
+      "assets/covers/327-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-06-13T14:37:51+03:00"
+  },
+  {
+    "id": 331,
+    "title": "Half-Life 2 - OneShot: Source DEMO",
+    "category": "port_or_remake",
+    "description": "Порт игры OneShot на движок Source.",
+    "version": null,
+    "author": "hp_",
+    "developer": null,
+    "team": null,
+    "status": "Демо (Готов к игре)",
+    "platforms": "Windows, Linux.",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Other"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/file/870da00008447f056f7f0140fb2a432378318155fd645fbfc23e75404b414063/summary"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://www.moddb.com/mods/oneshot-source1/downloads/oneshotsource"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://www.moddb.com/downloads/start/307545/all?referer=https%3A%2F%2Fwww.moddb.com%2Fmods%2Foneshot-source1%2Fdownloads%2Foneshotsource"
+      }
+    ],
+    "published_at": "2026-06-30T22:55:06+03:00",
+    "publication_details": "✨ Half-Life 2 - OneShot: Source DEMO\n\nПорт игры OneShot на движок Source. \n\n📊 О порте:\n• Автор: hp_\n• Платформа: Windows, Linux. \n• Статус: Демо (Готов к игре) \n• Безопасность: VirusTotal | Hybrid Analysis (Чисто)\n• Взято из:",
+    "compatibility": null,
+    "images": [
+      "assets/covers/331-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-06-30T22:55:06+03:00"
+  },
+  {
+    "id": 334,
+    "title": "OneShot: Flying Machine",
+    "category": "fan_game",
+    "description": "Всегда мечтали полетать на самолёте летательном аппарате из OneShot? Тогда эта фан игра для вас",
+    "version": null,
+    "author": "GriddMeirax",
+    "developer": null,
+    "team": null,
+    "status": "Релиз",
+    "platforms": "Windows",
+    "language": "Англ.",
+    "engine": "GDevelop",
+    "tags": [
+      "OneShot",
+      "Games"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/file/7e1c9c9fc1cab9d715d9fd59e0dd5cba47c20a158c43e44e43f464c84e17591d"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на игру",
+        "url": "https://griddmeirax.itch.io/oneshotplane"
+      },
+      {
+        "type": "mirror",
+        "label": "GoogleDrive",
+        "url": "https://drive.google.com/file/d/1gCKo3aG51fYfMSo5PtfePrCdFyYEP94H/view?usp=sharing"
+      }
+    ],
+    "published_at": "2026-07-01T10:37:37+03:00",
+    "publication_details": "✨ OneShot: Flying Machine\n\nВсегда мечтали полетать на самолёте летательном аппарате из OneShot? Тогда эта фан игра для вас\n\n📊 Об игре:\n• Автор: GriddMeirax\n• Движок: GDevelop\n• Язык: Англ.\n• Платформа: Windows\n• Статус: Релиз\n• Безопасность: VirusTotal",
+    "compatibility": null,
+    "images": [
+      "assets/covers/334-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-07-01T10:37:37+03:00"
+  },
+  {
+    "id": 335,
+    "title": "Dogverse.VHS",
+    "category": "oneshot_mod",
+    "description": "Существо, похожее на собаку, направлялось в Walmart. Один путь привёл к другому, и теперь оно случайно оказалось в мире OneShot.\n(По сути, это OneShot, если бы это была типичная скучная и неоригинальная RPG в жанре kusoge, в которой нет ничего оригинального.)",
+    "version": null,
+    "author": "goobert4000",
+    "developer": null,
+    "team": null,
+    "status": "Релиз/в разработке (готов к игре).",
+    "platforms": "Windows, Android — (подробнее на странице проекта)",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "подробнее на странице проекта · Ссылка на мод",
+        "url": "https://goobert4000.itch.io/dogversevhs"
+      },
+      {
+        "type": "security_report",
+        "label": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/file/d7c27d9cc6a01ee1617c702147ebce9ed755e6a4af83a9003d33f7c2129e7e3f/summary"
+      },
+      {
+        "type": "security_report",
+        "label": "VirusTotal (RPG_RT.exe)",
+        "url": "https://www.virustotal.com/gui/file/7f626ede20b995b6bfed8f82d0c0b20b2a5481d29480595adf38e0585c0caf75/summary"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://drive.google.com/file/d/1VmXYii09Kn7eTAA20IJWMAdSmHTDbxtP/view?usp=sharing"
+      }
+    ],
+    "published_at": "2026-07-01T17:41:36+03:00",
+    "publication_details": "✨ Dogverse.VHS\n\nСущество, похожее на собаку, направлялось в Walmart. Один путь привёл к другому, и теперь оно случайно оказалось в мире OneShot.\n(По сути, это OneShot, если бы это была типичная скучная и неоригинальная RPG в жанре kusoge, в которой нет ничего оригинального.)\n\n📊 О модификации:\n• Автор: goobert4000\n• Платформа: Windows, Android — (подробнее на странице проекта)\n• Статус: Релиз/в разработке (готов к игре).\n• Безопасность: VirusTotal | VirusTotal (RPG_RT.exe) —  Безопасно, но важное уточнение: RPG Maker 2003 не имеет уязвимостей и не представляет угроз. Однако язык Ruby не на 100 % безопасен. Что это означает? Если у вас возникают подозрения насчёт файла, проверьте его через VirusTotal или Hybrid Analysis. Именно этот проект чист.",
+    "compatibility": null,
+    "images": [
+      "assets/covers/335-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-07-01T17:41:36+03:00"
+  },
+  {
+    "id": 336,
+    "title": "FRISK MOD!",
+    "category": "oneshot_mod",
+    "description": "Замена спрайтов Мировой Машины на Фриск из Undertale.",
+    "version": null,
+    "author": "RealIlivk",
+    "developer": null,
+    "team": null,
+    "status": "Релиз (готов к использованию)",
+    "platforms": "ALL",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mods",
+      "Theme",
+      "Art"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://gamejolt.com/games/friskmodoneshot/981560"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://drive.google.com/file/d/1WKr2nuIBoWXTyAa7aGm_893JHHZmwGdN/view?usp=drivesdk"
+      }
+    ],
+    "published_at": "2026-07-03T11:59:36+03:00",
+    "publication_details": "✨ FRISK MOD! \n\nЗамена спрайтов Мировой Машины на Фриск из Undertale. \n\n📊 О моде:\n• Автор: RealIlivk\n• Платформа: ALL\n• Статус: Релиз (готов к использованию)\n• Безопасность: VirusTotal | Hybrid Analysis (Чисто, обычная замена текстур)\n\n❔ Инструкция:\nЗамените скачанные файлы в папке OneShot/Characters/Graphics",
+    "compatibility": null,
+    "images": [
+      "assets/covers/336-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-07-03T11:59:36+03:00"
+  },
+  {
+    "id": 337,
+    "title": "Undershot: SunSet",
+    "category": "crossover_mod",
+    "description": "Вы играли в UnderShot и OneTale, но чувствуете, что в них не хватает немного Spice? (Мод, который добавляет Нико из OneShot в Undertale вместе с двумя гей-призраками из мода Undertale Red & Yellow)",
+    "version": null,
+    "author": "RealIlivk",
+    "developer": null,
+    "team": null,
+    "status": "Релиз (Готов к игре)",
+    "platforms": "Windows, Linux.",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Games"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/file/ac862f287ccd1036dbf0caadf2ad637998921b69035e0e99eacff7b090085351/summary"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://gamejolt.com/games/UnderShot-SunSet/984137"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://drive.google.com/file/d/1nyfDyO1zB2PYENrpRONkM64z-lBJ74gi/view?usp=drivesdk"
+      }
+    ],
+    "published_at": "2026-07-05T14:53:57+03:00",
+    "publication_details": "✨ Undershot: SunSet\n\nВы играли в UnderShot и OneTale, но чувствуете, что в них не хватает немного Spice? (Мод, который добавляет Нико из OneShot в Undertale вместе с двумя гей-призраками из мода Undertale Red & Yellow) \n\n📊 О моде:\n• Автор: RealIlivk \n• Платформа: Windows, Linux.\n• Статус: Релиз (Готов к игре) \n• Безопасность: VirusTotal | Hybrid Analysis (Чисто)",
+    "compatibility": null,
+    "images": [
+      "assets/covers/337-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-07-05T14:53:57+03:00"
+  },
+  {
+    "id": 338,
+    "title": "ONETALE DYING LIGHT",
+    "category": "fan_game",
+    "description": "После бесчисленных геноцидных путей, которые совершил игрок... Нико полностью сломлена всем этим. Она снова попадает в Судный зал, где ей предстоит сразиться с Сансом... но на этот раз что-то изменилось... Санс знает гораздо больше, чем обычно.",
+    "version": null,
+    "author": "Quasar",
+    "developer": null,
+    "team": null,
+    "status": "Ранний доступ",
+    "platforms": "Windows",
+    "language": "Англ.",
+    "engine": "Scratch/turbowarp",
+    "tags": [
+      "OneShot",
+      "Games"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/file/3fd1ecefcea0b798cb9c5d8b20b5c7b13740e9d2194e929355a8acc7de974c0a?nocache=1"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на игру",
+        "url": "https://gamejolt.com/games/ONETALE-DYING/1056335"
+      },
+      {
+        "type": "mirror",
+        "label": "GoogleDrive",
+        "url": "https://drive.google.com/file/d/1C6fTiJEd4ELMHA47JECATI7e8dciK-9d/view?usp=sharing"
+      }
+    ],
+    "published_at": "2026-07-08T11:41:37+03:00",
+    "publication_details": "✨ONETALE DYING LIGHT\n\nПосле бесчисленных геноцидных путей, которые совершил игрок... Нико полностью сломлена всем этим. Она снова попадает в Судный зал, где ей предстоит сразиться с Сансом... но на этот раз что-то изменилось... Санс знает гораздо больше, чем обычно.\n\n📊 Об игре:\n• Автор: Quasar\n• Движок: Scratch/turbowarp\n• Язык: Англ.\n• Платформа: Windows\n• Статус: Ранний доступ\n• Безопасность: VirusTotal",
+    "compatibility": null,
+    "images": [
+      "assets/covers/338-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-07-08T11:41:37+03:00"
+  },
+  {
+    "id": 339,
+    "title": "Minecraft - NIko Custom Model by Ashtenic",
+    "category": "crossover_mod",
+    "description": "Модель Нико которая заменяет игрока в майнкрафт.",
+    "version": null,
+    "author": "AverageNintenGuy",
+    "developer": null,
+    "team": null,
+    "status": "Релиз (Готов к использованию)",
+    "platforms": "Windows, Linux.",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Minecraft",
+      "RP"
+    ],
+    "links": [
+      {
+        "type": "download",
+        "label": "Скачать модель",
+        "url": "https://drive.google.com/file/d/1ZKVLRfELszBZMK2DtSZX8NKndButapfa/view?usp=drivesdk"
+      }
+    ],
+    "published_at": "2026-07-10T22:08:32+03:00",
+    "publication_details": "✨ Minecraft - NIko Custom Model by Ashtenic\n\nМодель Нико которая заменяет игрока в майнкрафт. \n\n📊 О модели:\n• Автор: AverageNintenGuy\n• Платформа: Windows, Linux. \n• Статус: Релиз (Готов к использованию) \n• Безопасность: VirusTotal | Hybrid Analysis (Чисто, обычная замена модели.)\n• Взято из: \n\n❔Инструкция:\n1. Скачайте модельку и Customizable Player Models. \n2. Положите файл Niko.cpmmodel в папку .minecraft/player_models/ (если её нет, создайте). \n3. В игре открой меню жестов (кнопка G) - Models - выбери модель Niko и активируй её.",
+    "compatibility": null,
+    "images": [
+      "assets/covers/339-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-07-10T22:08:32+03:00"
+  },
+  {
+    "id": 349,
+    "title": "NikoClick",
+    "category": "fan_game",
+    "description": "Небольшая фанатская игра по OneShot. Окунитесь в приключения Нико в стиле кликера: кликайте, улучшайтесь и исследуйте знакомые локации в мире OneShot!\n\nИ помните, у вас есть только один шанс всё сделать правильно.",
+    "version": null,
+    "author": "Pokolega (я)",
+    "developer": null,
+    "team": null,
+    "status": "Релиз",
+    "platforms": "Windows",
+    "language": "Рус.",
+    "engine": "Clickteam",
+    "tags": [
+      "OneShot",
+      "Games"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/file/adff7f34b45a80972ecb0ce4b1ebbabfccdfd3096ec01f8b5f0a5c6f91fa0c51/detection"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на игру",
+        "url": "https://gamejolt.com/games/nikoclick/1084883"
+      },
+      {
+        "type": "mirror",
+        "label": "GoogleDrive",
+        "url": "https://drive.google.com/file/d/1TdhIM4V7IKL9g4mEgrJ-qVO5R7df4t_p/view?usp=sharing"
+      }
+    ],
+    "published_at": "2026-07-19T09:14:39+03:00",
+    "publication_details": "✨NikoClick\n\nНебольшая фанатская игра по OneShot. Окунитесь в приключения Нико в стиле кликера: кликайте, улучшайтесь и исследуйте знакомые локации в мире OneShot!\n\nИ помните, у вас есть только один шанс всё сделать правильно.\n\n📊 Об игре:\n• Автор: Pokolega (я)\n• Движок: Clickteam\n• Язык: Рус.\n• Платформа: Windows\n• Статус: Релиз\n• Безопасность: VirusTotal",
+    "compatibility": null,
+    "images": [
+      "assets/covers/349-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-07-19T09:14:39+03:00"
+  },
+  {
+    "id": 350,
+    "title": "TwitchShot",
+    "category": "modding_tool_or_patch",
+    "description": "Набор скриптов, которые моддеры могут добавить в свои собственные модификации, чтобы позволить чату Twitch управлять игрой. Должен потребовать минимальных изменений.",
+    "version": null,
+    "author": "Symphony",
+    "developer": null,
+    "team": null,
+    "status": "Релиз, требует изменений.",
+    "platforms": "Windows.",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/file-analysis/MmViMjdmZjZlNjM0NWU4NGY1ZjE5MWZkNmJkOTc2MTc6MTc4NDU2OTU3NA=="
+      },
+      {
+        "type": "security_report",
+        "label": "Hybrid Analysis",
+        "url": "http://hybrid-analysis.com/sample/d28a92c23aef28a1befde686e812f0c862e5e44440097ac9a105b955286ffc02"
+      },
+      {
+        "type": "mirror",
+        "label": "GoogleDrive",
+        "url": "https://drive.google.com/file/d/1a7gEnb9oTQQQfzsM0or2WJkMNMa1DiEr/view?usp=drivesdk"
+      }
+    ],
+    "published_at": "2026-07-20T21:02:41+03:00",
+    "publication_details": "✨ TwitchShot\n\nНабор скриптов, которые моддеры могут добавить в свои собственные модификации, чтобы позволить чату Twitch управлять игрой. Должен потребовать минимальных изменений.\n\nShowcase:\n \n\n📊 О моде:\n• Автор: Symphony\n• Платформа: Windows. \n• Статус: Релиз, требует изменений. \n• Безопасность: VirusTotal | Hybrid Analysis (Чисто, возможно странное поведение кода) \n\n❓ Инструкция:\nДополнительную информацию см. в файле usage.txt",
+    "compatibility": null,
+    "images": [
+      "assets/covers/350-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-07-20T21:02:41+03:00"
+  },
+  {
+    "id": 351,
+    "title": "Portal Mod",
+    "category": "oneshot_mod",
+    "description": "Это довольно простой мод, добавляющий портальную пушку в OneShot. Вы можете стрелять порталами по любой твердой поверхности высотой в две клетки.",
+    "version": null,
+    "author": "Symphony",
+    "developer": null,
+    "team": null,
+    "status": "Релиз, возможны баги.",
+    "platforms": "Windows, Linux.",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/file/32f49bc0d2b599b17e1d537a31f8fe6bc26f8785e08308b92c589d34a698593a/summary"
+      },
+      {
+        "type": "security_report",
+        "label": "Hybrid Analysis",
+        "url": "https://hybrid-analysis.com/sample/32f49bc0d2b599b17e1d537a31f8fe6bc26f8785e08308b92c589d34a698593a"
+      },
+      {
+        "type": "mirror",
+        "label": "GoogleDrive",
+        "url": "https://drive.google.com/file/d/1j5MNUhpx8ZwLNaPYiFRU7_kzVxwBdOpE/view?usp=drivesdk"
+      }
+    ],
+    "published_at": "2026-07-25T12:21:04+03:00",
+    "publication_details": "✨ Portal Mod\n\nЭто довольно простой мод, добавляющий портальную пушку в OneShot. Вы можете стрелять порталами по любой твердой поверхности высотой в две клетки.\n\n📊 О моде:\n• Автор: Symphony\n• Платформа: Windows, Linux.\n• Статус: Релиз, возможны баги.\n• Безопасность: VirusTotal | Hybrid Analysis (Чисто) \n\n❓ Инструкция:\nРаспакуйте архив в папку OneShot(2016).",
+    "compatibility": null,
+    "images": [
+      "assets/covers/351-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-07-25T12:21:04+03:00"
+  },
+  {
+    "id": 358,
+    "title": "OneShot: Sunshine",
+    "category": "port_or_remake",
+    "description": "Его главная цель — улучшить оригинальный OneShot 2016 года, как в техническом плане, так и в визуальном. Поддержка модов, поддержка 16:9, планируются порты на множество систем и много чего ещё!",
+    "version": null,
+    "author": "Issac332, Визя, DepressedTWM, referr, команда Kyronix, Creature_of_steel1, DesMo, Обси, K1RMAN",
+    "developer": null,
+    "team": null,
+    "status": "Демо (в разработке)",
+    "platforms": "Windows, Linux.",
+    "language": "неизвестно.",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/file/8291e1471a8a98c1d8fdc8fad4c9421db3c254262038428214eea1ede9b3c8f4/summary"
+      },
+      {
+        "type": "mirror",
+        "label": "GoogleDrive(Windows)",
+        "url": "https://drive.google.com/file/d/1aXWQh8GX0mEruzwpC-h3VQMXd1PwA4AH/view?usp=drivesdk"
+      },
+      {
+        "type": "mirror",
+        "label": "GoogleDrive(Linux)",
+        "url": "https://drive.google.com/file/d/1WmYi0t2TEUV1NF4_evb9ugNPCCrvey5_/view?usp=drivesdk"
+      }
+    ],
+    "published_at": "2026-07-29T09:38:15+03:00",
+    "publication_details": "✨ OneShot: Sunshine\n\nЕго главная цель — улучшить оригинальный OneShot 2016 года, как в техническом плане, так и в визуальном. Поддержка модов, поддержка 16:9, планируются порты на множество систем и много чего ещё!\n\n📊 Об игре:\n• Приняли участие в разработке: Issac332, \"Визя\", DepressedTWM, referr, Команда Kyronix, Creature_of_steel1, DesMo, Обси, K1RMAN.\n• Язык: неизвестно.\n• Платформа: Windows, Linux.\n• Статус: Демо (в разработке)\n• Безопасность: VirusTotal (Чисто)",
+    "compatibility": "OneShot 2016",
+    "images": [
+      "assets/covers/358-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-07-29T09:38:15+03:00"
+  },
+  {
+    "id": 363,
+    "title": "Customizable April Fool's Effects",
+    "category": "oneshot_mod",
+    "description": "Первоапрельские эффекты OneShot портят вам погружение в игру, и вы не хотите устанавливать системное время? Или вы предпочитаете оставлять их включенными навсегда? В любом случае, этот плагин поможет вам.\nНастройки находятся в меню настроек OneShot.",
+    "version": null,
+    "author": "RedstoneRuler",
+    "developer": null,
+    "team": null,
+    "status": "Релиз.",
+    "platforms": "Windows, Linux.",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/file/3b0a66c26f4c3671c7a4888e36dfe78a84097e3d997cef6e6b2443f2e464c4d0?nocache=1"
+      },
+      {
+        "type": "mirror",
+        "label": "GoogleDrive",
+        "url": "https://drive.google.com/file/d/1ypFK5sIQVLGOOQfXJN6RPZcQTQgb2FF8/view?usp=drivesdk"
+      }
+    ],
+    "published_at": "2026-08-03T20:03:52+03:00",
+    "publication_details": "✨ Customizable April Fool's Effects\n\nПервоапрельские эффекты OneShot портят вам погружение в игру, и вы не хотите устанавливать системное время? Или вы предпочитаете оставлять их включенными навсегда? В любом случае, этот плагин поможет вам.\nНастройки находятся в меню настроек OneShot. \n\n📊 О моде:\n• Автор: RedstoneRuler\n• Платформа: Windows, Linux.\n• Статус: Релиз.\n• Безопасность: VirusTotal (Чисто) \n\n❓ Инструкция:\nРаспакуйте архив в папку OneShot(2016).",
+    "compatibility": null,
+    "images": [
+      "assets/covers/363-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-08-03T20:03:52+03:00"
+  },
+  {
+    "id": 378,
+    "title": "UTY Brutal Mode",
+    "category": "other_game_mod",
+    "description": "Undertale Yellow Brutal Mode - это масштабная хардкорная модификация, которая превратит ваше прохождение по пути мести в настоящее испытание на прочность. Мод разработан исключительно для пути мести: он добавляет новых боссов, уникальные руны, магию и много чего еще, полностью переворачивая привычный геймплей.\n\nНо если вам даже этого мало, то в моде присутствует режим NG+, в котором вас ждет еще больше скрытых боссов, а рядовые враги станут в разы сильнее.",
+    "version": null,
+    "author": "HalfAHeartCoding",
+    "developer": null,
+    "team": null,
+    "status": "Релиз.",
+    "platforms": "Windows",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "Mods",
+      "Undertale"
+    ],
+    "links": [
+      {
+        "type": "other",
+        "label": "игрой",
+        "url": "https://gamejolt.com/games/UndertaleYellow/136925"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://gamebanana.com/mods/527807"
+      },
+      {
+        "type": "mirror",
+        "label": "GoogleDrive",
+        "url": "https://drive.google.com/file/d/1Y1qDtpuNiK0IT2ekjGMw5S6YMxCPW-7O/view?usp=sharing"
+      }
+    ],
+    "published_at": "2026-08-15T06:14:11+03:00",
+    "publication_details": "✨ UTY Brutal Mode\n\nUndertale Yellow Brutal Mode - это масштабная хардкорная модификация, которая превратит ваше прохождение по пути мести в настоящее испытание на прочность. Мод разработан исключительно для пути мести: он добавляет новых боссов, уникальные руны, магию и много чего еще, полностью переворачивая привычный геймплей.\n\nНо если вам даже этого мало, то в моде присутствует режим NG+, в котором вас ждет еще больше скрытых боссов, а рядовые враги станут в разы сильнее.\n\n📊 О моде:\n• Автор: HalfAHeartCoding\n• Платформа: Windows\n• Статус: Релиз.\n\n❓ Инструкция:\nВставьте с заменой файл data.win в папку с игрой",
+    "compatibility": null,
+    "images": [
+      "assets/covers/378-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-08-15T06:14:11+03:00"
+  },
+  {
+    "id": 387,
+    "title": "Русификатор к OneShot: Fading Memory",
+    "category": "oneshot_translation",
+    "description": "Русификатор для модификации OneShot: Fading Memory. Перевод выполнен с использованием инструментов искусственного интеллекта.",
+    "version": null,
+    "author": "vexar",
+    "developer": null,
+    "team": null,
+    "status": "в разработке.",
+    "platforms": "Windows, Linux.",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/file/47fafd1d3202de08e7aec84b7e3fed29eff0a82ccbc15de666042a15348dc95a?nocache=1"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://github.com/vexar-m/OneShot-Fading-Memory-RUS-"
+      }
+    ],
+    "published_at": "2026-08-16T23:18:44+03:00",
+    "updates": [
+      {
+        "version": null,
+        "note": "Разработка русификатора завершена: полный перевод игры, частичный перевод настроек и меню, исправлены известные баги перевода.",
+        "date": "2026-10-26T14:41:38+03:00"
+      }
+    ],
+    "publication_details": "✨ Русификатор к OneShot: Fading Memory\n\nРусификатор для модификации OneShot: Fading Memory. Перевод выполнен с использованием инструментов искусственного интеллекта.\n\n📊 О моде:\n• Автор: vexar\n• Платформа: Windows, Linux.\n• Статус: в разработке.\n• Безопасность: VirusTotal (Чисто) \n\n❓ Инструкция:\nВсе инструкции в README.txt.",
+    "compatibility": null,
+    "images": [
+      "assets/covers/387-1.jpg"
+    ],
+    "updated_at": "2026-10-26T14:41:38+03:00"
+  },
+  {
+    "id": 388,
+    "title": "OneShot at Scarlet Calamity",
+    "category": "fan_game",
+    "description": "OneShot at Scarlet Calamity - это фанатская игра в стиле FNaF, в которой представлены 13 разных персонажей из Oneshot, Touhou и Calamity Mod",
+    "version": null,
+    "author": "BagelWithShades",
+    "developer": null,
+    "team": null,
+    "status": "Ранний доступ",
+    "platforms": "Windows",
+    "language": "Англ.",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Games"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/file/9e83b1120c0912d9f1ada244a15606a5f637156f5a83e09f21524099338aa277?nocache=1"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на игру",
+        "url": "https://gamejolt.com/games/OSaSC/1091441"
+      },
+      {
+        "type": "mirror",
+        "label": "GoogleDrive",
+        "url": "https://drive.google.com/file/d/1DBxKBYtsBZUJup5urp1Ng43KW_owN1FB/view?usp=sharing"
+      }
+    ],
+    "published_at": "2026-08-20T09:36:24+03:00",
+    "publication_details": "✨ OneShot at Scarlet Calamity\n\nOneShot at Scarlet Calamity - это фанатская игра в стиле FNaF, в которой представлены 13 разных персонажей из Oneshot, Touhou и Calamity Mod\n\n📊 Об игре:\n• Автор: BagelWithShades\n• Язык: Англ.\n• Платформа: Windows\n• Статус: Ранний доступ\n• Безопасность: VirusTotal (Чисто)",
+    "compatibility": null,
+    "images": [
+      "assets/covers/388-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-08-20T09:36:24+03:00"
+  },
+  {
+    "id": 389,
+    "title": "Real Chronicles Final Mix",
+    "category": "fan_game",
+    "description": "Real Chronicles Final Mix — ироничная короткая JRPG в стиле EarthBound. Нико из OneShot пытается отбить театр у Джеффа Безоса, чтобы посмотреть The Game Awards.",
+    "version": null,
+    "author": "whethervane",
+    "developer": null,
+    "team": null,
+    "status": "Релиз.",
+    "platforms": "Windows, Linux.",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Games"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/file/5e45ccef6e60b9818d797a724c7f844722167018fbcb130d77bcbdbcafe2f24d/detection"
+      },
+      {
+        "type": "security_report",
+        "label": "VirusTotal №2",
+        "url": "https://www.virustotal.com/gui/file/b2fe0f8cd0adb1d221d662e5f33b36b8245413178d8986b0d6dd3c42fc6d78de/detection"
+      },
+      {
+        "type": "security_report",
+        "label": "VirusTotal №3",
+        "url": "https://www.virustotal.com/gui/file/5b80b1a35e16416d3246931a76674328d6d228f3eb4bd04b2b70edd5aed88817/summary"
+      },
+      {
+        "type": "security_report",
+        "label": "Hybrid Analysis",
+        "url": "https://hybrid-analysis.com/sample/b2fe0f8cd0adb1d221d662e5f33b36b8245413178d8986b0d6dd3c42fc6d78de"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на игру",
+        "url": "https://gamejolt.com/games/realchroniclesfm/894548"
+      }
+    ],
+    "published_at": "2026-08-21T17:09:40+03:00",
+    "publication_details": "✨ Real Chronicles Final Mix\n\nReal Chronicles Final Mix — ироничная короткая JRPG в стиле EarthBound. Нико из OneShot пытается отбить театр у Джеффа Безоса, чтобы посмотреть The Game Awards.\n\n📊 Об игре:\n• Автор: whethervane\n• Платформа: Windows, Linux.\n• Статус: Релиз.\n• Безопасность: VirusTotal | VirusTotal №2 | VirusTotal №3 | Hybrid Analysis (Чисто)",
+    "compatibility": null,
+    "images": [
+      "assets/covers/389-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-08-21T17:09:40+03:00"
+  },
+  {
+    "id": 390,
+    "title": "Jaket",
+    "category": "other_game_mod",
+    "description": "Эта модификация, добавляет в игру ULTRAKILL поддержку многопользовательской игры через Steamworks",
+    "version": null,
+    "author": "xzxADIxzx",
+    "developer": null,
+    "team": null,
+    "status": "Релиз (возможны баги).",
+    "platforms": "Windows, Linux.",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "Ultrakill",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/file/1bd29388256b4035b0a4c330258fc2a3a56c6b171045e6aaf794a7ffc520494d"
+      },
+      {
+        "type": "other",
+        "label": "r2modman",
+        "url": "https://github.com/ebkr/r2modmanPlus"
+      },
+      {
+        "type": "other",
+        "label": "зависимостей",
+        "url": "https://thunderstore.io/c/ultrakill/p/BepInEx/BepInExPack/"
+      },
+      {
+        "type": "other",
+        "label": "мода",
+        "url": "https://thunderstore.io/c/ultrakill/p/xzxADIxzx/Jaket"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://thunderstore.io/c/ultrakill/p/xzxADIxzx/Jaket/"
+      }
+    ],
+    "published_at": "2026-08-25T11:19:38+03:00",
+    "publication_details": "✨ Jaket\n\nЭта модификация, добавляет в игру ULTRAKILL поддержку многопользовательской игры через Steamworks\n\n📊 О моде:\n• Автор: xzxADIxzx\n• Платформа: Windows, Linux.\n• Статус: Релиз (возможны баги).\n• Безопасность: VirusTotal (Чисто) \n\n❓ Инструкция:\nУстановка через r2modman.\nЛибо ручная:\n1. Установка зависимостей\n2. Установка мода\n3. Распаковка мода по пути - \"BepInEx/plugins/Jaket/Jaket.dll\"\n\n⚠️ Если мод не работает!\nОткатите или выберите раннию версию игры Ultrakill в стиме.",
+    "compatibility": null,
+    "images": [
+      "assets/covers/390-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-08-25T11:19:38+03:00"
+  },
+  {
+    "id": 391,
+    "title": "DELTARUNE DEMO (главы 1-2)",
+    "category": "other_game_translation",
+    "description": "Русификатор от LazyDesman для Deltarune.\nОсобенности русификатора:\nПолная локализация текста, спрайтов и звука.\nПоддержка опции переключения между адаптациями и транслитом.\nМобильный порт и перевод версии для Nintendo Switch 1 (доступен в нашем Телеграм-канале)",
+    "version": null,
+    "author": "LazyDesman",
+    "developer": null,
+    "team": null,
+    "status": "в разработке.",
+    "platforms": "Windows.",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "Deltarune",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "other",
+        "label": "Deltarune",
+        "url": "https://store.steampowered.com/app/1671210/DELTARUNE/"
+      },
+      {
+        "type": "security_report",
+        "label": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/file/d321fdde80c26c871d7d47b6d45fdda5606f6eb34ad7501769e66bd8e7f4a8e0"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://gamejolt.com/games/deltarune_rus/979798"
+      },
+      {
+        "type": "mirror",
+        "label": "GoogleDrive",
+        "url": "https://drive.google.com/file/d/1wqI5EEQg4ZlgbkT3KOuIaJn94uI3dB4G/view?usp=sharing"
+      }
+    ],
+    "published_at": "2026-08-26T11:00:56+03:00",
+    "publication_details": "✨ DELTARUNE DEMO (главы 1-2) \n\nРусификатор от LazyDesman для Deltarune.\nОсобенности русификатора:\nПолная локализация текста, спрайтов и звука.\nПоддержка опции переключения между адаптациями и транслитом.\nМобильный порт и перевод версии для Nintendo Switch 1 (доступен в нашем Телеграм-канале)\n\n📊 О моде:\n• Автор: LazyDesman\n• Платформа: Windows.\n• Статус: в разработке.\n• Безопасность: VirusTotal (Чисто)",
+    "compatibility": null,
+    "images": [
+      "assets/covers/391-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-08-26T11:00:56+03:00"
+  },
+  {
+    "id": 392,
+    "title": "FNF' : OneShot (Vs Niko)",
+    "category": "crossover_mod",
+    "description": "Фан-модификация FNF с персонажами из игры OneShot.",
+    "version": null,
+    "author": "Rei the Goat",
+    "developer": null,
+    "team": null,
+    "status": "Релиз.",
+    "platforms": "Windows.",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "FNF",
+      "OneShot",
+      "Games"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/file/813d9cba0a6531e8b3cb6e7d591d74be3bf79dbdfc01042b4a14abec054a25d7/summary"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://gamebanana.com/mods/348094"
+      }
+    ],
+    "published_at": "2026-08-31T10:14:04+03:00",
+    "publication_details": "✨ FNF' : OneShot (Vs Niko)\n\nФан-модификация FNF с персонажами из игры OneShot.\n\n📊 Об игре:\n• Автор: Rei the Goat\n• Платформа: Windows.\n• Статус: Релиз.\n• Безопасность: VirusTotal (Чисто)",
+    "compatibility": null,
+    "images": [
+      "assets/covers/392-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-08-31T10:14:04+03:00"
+  },
+  {
+    "id": 393,
+    "title": "Nikpong",
+    "category": "fan_game",
+    "description": "Это, по сути, Pong для игры на одном экране, но с некоторыми особенностями и в стиле OneShot.",
+    "version": null,
+    "author": "Egorassy",
+    "developer": null,
+    "team": null,
+    "status": "Релиз.",
+    "platforms": "Windows.",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Games"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/file/91bf150c5cc14d69e6c2a3e2e82be73b91666ba511485f59abc6f86b2b51d62a"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на игру",
+        "url": "https://egorassy.itch.io/nikpong"
+      },
+      {
+        "type": "mirror",
+        "label": "GoogleDrive",
+        "url": "https://drive.google.com/file/d/1NgDP9umuTufpdyH8yLidCs2YHMk4U0Tn/view?usp=drivesdk"
+      }
+    ],
+    "published_at": "2026-09-04T07:18:32+03:00",
+    "publication_details": "✨ Nikpong\n\nЭто, по сути, Pong для игры на одном экране, но с некоторыми особенностями и в стиле OneShot. \n\n📊 Об игре:\n• Автор: Egorassy\n• Платформа: Windows.\n• Статус: Релиз.\n• Безопасность: VirusTotal (Чисто)",
+    "compatibility": null,
+    "images": [
+      "assets/covers/393-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-09-04T07:18:32+03:00"
+  },
+  {
+    "id": 394,
+    "title": "OneShot Frostide Русификатор (Нико девочка)",
+    "category": "oneshot_translation",
+    "description": "Русификатор к моду OneShot Frostide, где к Нико обращаются как к девочке (так же как и она сама)",
+    "version": null,
+    "author": "hat_kid, maybevih, Поко",
+    "developer": null,
+    "team": null,
+    "status": "Релиз",
+    "platforms": null,
+    "language": "Рус.",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mod"
+    ],
+    "links": [
+      {
+        "type": "other",
+        "label": "OneShot Frostide",
+        "url": "https://zimberzimber.itch.io/oneshot-frostide"
+      },
+      {
+        "type": "mirror",
+        "label": "GoogleDrive",
+        "url": "https://drive.google.com/file/d/1ic4m7JLpjlqy6GCSGBpMhy0yKxYb36KQ/view?usp=sharing"
+      }
+    ],
+    "published_at": "2026-09-06T08:21:42+03:00",
+    "publication_details": "✨ OneShot Frostide Русификатор (Нико девочка)\n\nРусификатор к моду OneShot Frostide, где к Нико обращаются как к девочке (так же как и она сама)\n\n📊 Об игре:\n• Автор: hat_kid, maybevih, Поко\n• Язык: Рус.\n• Статус: Релиз\n\n❓ Инструкция:\nВставьте с заменой файл ru.po в папку Languages",
+    "compatibility": null,
+    "images": [
+      "assets/covers/394-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-09-06T08:21:42+03:00"
+  },
+  {
+    "id": 406,
+    "title": "Undertale Yellow Randomizer",
+    "category": "other_game_mod",
+    "description": "Undertale Yellow Randomizer - мод для Undertale Yellow, который позволяет (почти) любому противнику появиться в совершенно любом месте игры",
+    "version": null,
+    "author": "Nightfall",
+    "developer": null,
+    "team": null,
+    "status": "Релиз.",
+    "platforms": "Windows",
+    "language": "Англ.",
+    "engine": null,
+    "tags": [
+      "Mods",
+      "Undertale"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/file/0cef8bf68824c2d0743a2f800f65535d3633a35265ff665f0d27d95942ffc308?nocache=1"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://gamejolt.com/games/undertaleyellowrandomizer/1060802"
+      },
+      {
+        "type": "mirror",
+        "label": "GoogleDrive",
+        "url": "https://drive.google.com/file/d/1JNw3avjhL45flGFnJUrojZveu44Jk7cN/view?usp=sharing"
+      }
+    ],
+    "published_at": "2026-09-10T04:34:29+03:00",
+    "publication_details": "✨ Undertale Yellow Randomizer\n\nUndertale Yellow Randomizer - мод для Undertale Yellow, который позволяет (почти) любому противнику появиться в совершенно любом месте игры\n\n📊 О моде:\n• Автор: Nightfall\n• Язык: Англ.\n• Платформа: Windows\n• Статус: Релиз.\n• Безопасность: VirusTotal (Чисто)",
+    "compatibility": null,
+    "images": [
+      "assets/covers/406-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-09-10T04:34:29+03:00"
+  },
+  {
+    "id": 410,
+    "title": "LimeTale",
+    "category": "fan_game",
+    "description": "Спустя год после событий OneShot Нико просыпается в незнакомом месте, населённом монстрами.",
+    "version": null,
+    "author": "PurPutPri",
+    "developer": null,
+    "team": null,
+    "status": "в разработке.",
+    "platforms": "Windows.",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "Undertale",
+      "OneShot",
+      "Games"
+    ],
+    "links": [
+      {
+        "type": "other",
+        "label": "PurPutPri",
+        "url": "https://gamejolt.com/@PurPutPri"
+      },
+      {
+        "type": "security_report",
+        "label": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/file-analysis/NzE5Y2NiM2Q4ZjBmMGI2NjNmNTAxMWFhZjIzYTY3ZTg6MTc5MDYxMTQwMg=="
+      },
+      {
+        "type": "security_report",
+        "label": "Hybrid Analysis",
+        "url": "https://hybrid-analysis.com/sample/72b26ded7b05e97eac320250771edd26c1f8c76a240c85d053ece55ec71530e4"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на игру",
+        "url": "https://gamejolt.com/games/LTale/1096092"
+      },
+      {
+        "type": "mirror",
+        "label": "GoogleDrive",
+        "url": "https://drive.google.com/file/d/1JzNXwLww3wT0qSuKy4pN5cFQv5Uk8T2c/view?usp=drivesdk"
+      }
+    ],
+    "published_at": "2026-09-28T19:59:23+03:00",
+    "publication_details": "✨ LimeTale\n\nСпустя год после событий OneShot Нико просыпается в незнакомом месте, населённом монстрами.\n\n📊Об игре:\n• Автор: PurPutPri\n• Платформа: Windows.\n• Статус: в разработке. \n• Безопасность: VirusTotal | Hybrid Analysis (Подозрительно ⚠️)",
+    "compatibility": null,
+    "images": [
+      "assets/covers/410-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-09-28T19:59:23+03:00"
+  },
+  {
+    "id": 411,
+    "title": "Исправленный русификатор на OneShot: WME.",
+    "category": "oneshot_translation",
+    "description": "В описании не нуждается. Разве что, вы можете выбрать пол Нико.",
+    "version": null,
+    "author": "kipfactory или OneShot | Русификатор и пр.",
+    "developer": null,
+    "team": null,
+    "status": "Релиз.",
+    "platforms": "Windows, Linux.",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/file/157254c85efcff328c55171b3f45efab669f48139d8b3859a8b84e30cf15b06c"
+      },
+      {
+        "type": "mirror",
+        "label": "GoogleDrive",
+        "url": "https://drive.google.com/file/d/1JzNXwLww3wT0qSuKy4pN5cFQv5Uk8T2c/view?usp=drivesdk"
+      }
+    ],
+    "published_at": "2026-09-28T20:21:32+03:00",
+    "publication_details": "✨ Исправленный русификатор на OneShot: WME. \n\nВ описании не нуждается. Разве что, вы можете выбрать пол Нико. \n\n📊О модификации:\n• Автор: kipfactory или OneShot | Русификатор и пр. \n• Платформа: Windows, Linux. \n• Статус: Релиз. \n• Безопасность: VirusTotal (Чисто).",
+    "compatibility": "OneShot: World Machine Edition",
+    "images": [
+      "assets/covers/411-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-09-28T20:21:32+03:00"
+  },
+  {
+    "id": 420,
+    "title": "Niko - OneShot (мод на Celeste)",
+    "category": "crossover_mod",
+    "description": "Этот мод заменяет спрайты Мэдлин в игровом процессе на спрайты Нико из Oneshot",
+    "version": null,
+    "author": "Zaro123",
+    "developer": null,
+    "team": null,
+    "status": "Релиз",
+    "platforms": null,
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mod"
+    ],
+    "links": [
+      {
+        "type": "instructions",
+        "label": "Подробная видео-инструкция",
+        "url": "https://youtu.be/9bsMCq_qwZI?si=cT9PdXLZSIf_7jT6"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на мод",
+        "url": "https://gamebanana.com/mods/251814#FileInfo_1114110"
+      },
+      {
+        "type": "mirror",
+        "label": "GoogleDrive",
+        "url": "https://drive.google.com/file/d/1VwDiSbcPfIO9AGArNG2FibBgh0JKS5Me/view?usp=sharing"
+      }
+    ],
+    "published_at": "2026-10-02T07:51:25+03:00",
+    "publication_details": "✨ Niko - OneShot (мод на Celeste)\n\nЭтот мод заменяет спрайты Мэдлин в игровом процессе на спрайты Нико из Oneshot\n\n📊 Об игре:\n• Автор: Zaro123\n• Статус: Релиз\n\n❓ Инструкция:\nПодробная видео-инструкция\n1) Установить Olympus\n2) Вставить архивы niko_-_celeste_e5a4a.zip и niko_-_celeste_skinhelper_4bf3b в папку .../Celeste/Mods/\n3) Установить недостающие зависимости в самой игре\n4) Выбрать скин в настройках модов",
+    "compatibility": null,
+    "images": [
+      "assets/covers/420-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-10-02T07:51:25+03:00"
+  },
+  {
+    "id": 425,
+    "title": "One Infection",
+    "category": "fan_game",
+    "description": "В конце солнцестояния Мировая машина была заражена вирусом, игра вышла за свои рамки. Теперь Нико предстоит сразиться с зараженной Машиной прямо на вашем рабочем столе",
+    "version": null,
+    "author": "Annas",
+    "developer": null,
+    "team": null,
+    "status": "Релиз",
+    "platforms": "Windows, Linux",
+    "language": "Англ.",
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Games"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/file/217e188596a630736771bf89a1052041918ace07287fb59d7edcb74e37e964a6?nocache=1"
+      },
+      {
+        "type": "project",
+        "label": "Ссылка на игру",
+        "url": "https://annasjk.itch.io/one-infection"
+      },
+      {
+        "type": "mirror",
+        "label": "GoogleDrive",
+        "url": "https://drive.google.com/file/d/1VKUW_qvljV2W59t7JnJ0HRKZdBe8kPhM/view?usp=sharing"
+      }
+    ],
+    "published_at": "2026-10-07T10:11:44+03:00",
+    "publication_details": "✨ One Infection\n\nВ конце солнцестояния Мировая машина была заражена вирусом, игра вышла за свои рамки. Теперь Нико предстоит сразиться с зараженной Машиной прямо на вашем рабочем столе\n\n📊 Об игре:\n• Автор: Annas\n• Язык: Англ.\n• Платформа: Windows, Linux\n• Статус: Релиз\n• Безопасность: VirusTotal (1/68)",
+    "compatibility": null,
+    "images": [
+      "assets/covers/425-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-10-07T10:11:44+03:00"
+  },
+  {
+    "id": 429,
+    "title": "OneShot: Our World Machine",
+    "category": "fan_game",
+    "description": "Это фанатская игра по OneShot, сосредоточенная вокруг... Не поверите - «Мировой Машины».",
+    "version": null,
+    "author": "Simply Static",
+    "developer": null,
+    "team": null,
+    "status": "В разработке",
+    "platforms": "Неизвестно",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "FunGames"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Страница проекта",
+        "url": "https://gamejolt.com/games/OurWorldMachine/1080010"
+      }
+    ],
+    "published_at": "2026-10-22T20:49:23+03:00",
+    "publication_details": "✨ OneShot: Our World Machine\n\nЭто фанатская игра по OneShot, сосредоточенная вокруг... Не поверите - «Мировой Машины».\n\n📊О моде:\n• Платформа: Неизвестно\n• Тип: Фанатская игра\n• Статус: В разработке\n• Автор: Simply Static",
+    "compatibility": null,
+    "images": [
+      "assets/covers/429-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-10-22T20:49:23+03:00"
+  },
+  {
+    "id": 436,
+    "title": "OneShot mod template",
+    "category": "modding_tool_or_patch",
+    "description": "Это пустой проект, предназначенный для создания модификаций к игре OneShot. В него входят скрипты, которые подготавливают рабочую папку проекта, упрощают распространение вашего мода, а также позволяют при желании отправлять на GitHub (push) и получать оттуда (pull) только необходимые изменения.",
+    "version": null,
+    "author": "JokieW, TehAwesomestKitteh",
+    "developer": null,
+    "team": null,
+    "status": "Релиз",
+    "platforms": "Windows",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Other"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Страница проекта",
+        "url": "https://github.com/JokieW/OneShotTemplate"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://drive.google.com/file/d/1gd0T0S21YcXVI6R3fBbDPySI3C42AnRH/view?usp=sharing"
+      }
+    ],
+    "published_at": "2026-10-26T13:45:12+03:00",
+    "publication_details": "✨ OneShot mod template\n\nЭто пустой проект, предназначенный для создания модификаций к игре OneShot. В него входят скрипты, которые подготавливают рабочую папку проекта, упрощают распространение вашего мода, а также позволяют при желании отправлять на GitHub (push) и получать оттуда (pull) только необходимые изменения.\n\n📊О моде: \n• Платформа: Windows\n• Тип: Другое\n• Статус: Релиз\n• Автор: JokieW, TehAwesomestKitteh \n\n❓ Инструкция:\n1. Запустите файл b_setup.bat\n2. Если ничего не произошло. Откройте файл b_setup.bat в любом текстовом редакторе и после параметра SET steam= укажите путь к библиотеке Steam, в которой установлена ​​игра OneShot. Например: SET steam=G:\\SteamLibrary",
+    "compatibility": null,
+    "images": [],
+    "updates": [],
+    "updated_at": "2026-10-26T13:45:12+03:00"
+  },
+  {
+    "id": 443,
+    "title": "OneShot: FruttyMoment Edition",
+    "category": "oneshot_mod",
+    "description": "Oneshot мод, который заменяет Niko на FruttyMoment",
+    "version": null,
+    "author": "@TheKeyOfDestiny",
+    "developer": null,
+    "team": null,
+    "status": "Релиз",
+    "platforms": "Windows / Linux",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "other",
+        "label": "@TheKeyOfDestiny",
+        "url": "https://gamejolt.com/@TheKeyOfDestiny"
+      },
+      {
+        "type": "other",
+        "label": "Моды и прочий контент на OneShot",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3527921428"
+      },
+      {
+        "type": "project",
+        "label": "Страница проекта",
+        "url": "https://gamejolt.com/games/FruttyMoment/902152"
+      }
+    ],
+    "published_at": "2026-11-07T21:32:20+03:00",
+    "publication_details": "✨ OneShot: FruttyMoment Edition\n\nOneshot мод, который заменяет Niko на FruttyMoment\n\n📊О моде: \n• Платформа: Windows / Linux\n• Тип: Мод \n• Статус: Релиз \n• Автор: @TheKeyOfDestiny\n• Взято из: Моды и прочий контент на OneShot",
+    "compatibility": null,
+    "images": [
+      "assets/covers/443-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-11-07T21:32:20+03:00"
+  },
+  {
+    "id": 446,
+    "title": "Hatless Niko",
+    "category": "oneshot_mod",
+    "description": "Респрайт мод на OneShot, который... убирает шляпу у Нико.",
+    "version": null,
+    "author": "GlюXen, Deetoie, vexar.",
+    "developer": null,
+    "team": "Kittens modding collective",
+    "status": "В разработке",
+    "platforms": "Windows",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Страница проекта",
+        "url": "https://gamejolt.com/@GLyuXen"
+      }
+    ],
+    "published_at": "2026-11-16T09:58:34+03:00",
+    "publication_details": "✨ Hatless Niko\n\nРеспрайт мод на OneShot, который... убирает шляпу у Нико.\n\n📊О моде:\n• Платформа: Windows\n• Тип: Мод\n• Статус: В разработке\n• Разработчики: GlюXen, Deetoie, vexar.\n• Команда: Kittens modding collective",
+    "compatibility": null,
+    "images": [
+      "assets/covers/446-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-11-16T09:58:34+03:00"
+  },
+  {
+    "id": 448,
+    "title": "Niko 3 A.I.R",
+    "category": "crossover_mod",
+    "description": "Этот Мод на Sonic 3 A.I.R. полностью заменяет Соника на Нико из OneShot",
+    "version": null,
+    "author": "Lilbamby Draws",
+    "developer": null,
+    "team": null,
+    "status": "Релиз",
+    "platforms": "Windows / Android / Linux",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "Sonic",
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "video",
+        "label": "Страница проекта",
+        "url": "https://www.youtube.com/watch?v=OBw4dguJmiw"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://drive.google.com/file/d/1GeIDk4ffTDXhB4oALpzk3HIRRthm5gSe/view?usp=sharing"
+      },
+      {
+        "type": "video",
+        "label": "Как устанавливать моды на Sonic 3 A.I.R.",
+        "url": "https://youtu.be/RcCxTBIgxPE?si=_GnJa_1PVxnJMYUe"
+      }
+    ],
+    "published_at": "2026-11-21T03:52:45+03:00",
+    "publication_details": "✨ Niko 3 A.I.R\n\nЭтот Мод на Sonic 3 A.I.R. полностью заменяет Соника на Нико из OneShot\n\n📊О моде: \n• Игра: Sonic 3 A.I.R.\n• Платформа: Windows / Android / Linux \n• Тип: Мод \n• Статус: Релиз\n• Автор: Lilbamby Draws",
+    "compatibility": null,
+    "images": [
+      "assets/covers/448-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-11-21T03:52:45+03:00"
+  },
+  {
+    "id": 449,
+    "title": "OneShot Developer Tools",
+    "category": "oneshot_mod",
+    "description": "Мод добавляет в игру меню Developer Tools (через стандартные настройки, пункт «Developer Tools») с инструментами для тестирования и отладки. А также... Экспериментов!",
+    "version": null,
+    "author": "vexar",
+    "developer": null,
+    "team": null,
+    "status": "Релиз",
+    "platforms": "Windows",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "download",
+        "label": "Скачать",
+        "url": "https://github.com/vexar-m/oneshot-devtools-mod/releases"
+      },
+      {
+        "type": "project",
+        "label": "Страница проекта",
+        "url": "https://github.com/vexar-m/oneshot-devtools-mod"
+      }
+    ],
+    "published_at": "2026-11-22T23:54:29+03:00",
+    "publication_details": "✨ OneShot Developer Tools\n\nМод добавляет в игру меню Developer Tools (через стандартные настройки, пункт «Developer Tools») с инструментами для тестирования и отладки. А также... Экспериментов!\n\n📊О моде: \n• Платформа: Windows\n• Тип: Мод\n• Статус: Релиз\n• Автор: vexar \n• А также: скрипт с хитбоксами взят у проекта OneShot Sunshine (GPL-2.0).",
+    "compatibility": null,
+    "images": [],
+    "updates": [],
+    "updated_at": "2026-11-22T23:54:29+03:00"
+  },
+  {
+    "id": 453,
+    "title": "Мод на мультиплеер для кооперативного прохождения",
+    "category": "oneshot_mod",
+    "description": "Неофициальный сетевой мод для OneShot (Steam-версия): играешь свою обычную игру, а твой друг ходит рядом как второй Нико. Связь идёт напрямую между вами через Radmin VPN, отдельный сервер не нужен.",
+    "version": null,
+    "author": "Максим",
+    "developer": "Claude (Anthropic)",
+    "team": null,
+    "status": "Бета",
+    "platforms": "Windows",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Страница проекта",
+        "url": "https://www.playground.ru/oneshot/file/oneshot_mod_na_multipleer_dlya_kooperativnogo_prohozhdeniya-1884533"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://drive.google.com/file/d/1ElqX5_ltjpVKDkQEd-GBSYCeh8g9fdq1/"
+      },
+      {
+        "type": "security_report",
+        "label": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/file/279a2a9aef0863d165c9ed0f6a586c830ec1fd21240fcb76ac99497987383b0a"
+      },
+      {
+        "type": "security_report",
+        "label": "Hybrid Analysis",
+        "url": "https://hybrid-analysis.com/sample/279a2a9aef0863d165c9ed0f6a586c830ec1fd21240fcb76ac99497987383b0a"
+      }
+    ],
+    "published_at": "2026-11-26T18:16:37+03:00",
+    "publication_details": "✨ Мод на мультиплеер для кооперативного прохождения\n\nНеофициальный сетевой мод для OneShot (Steam-версия): играешь свою обычную игру, а твой друг ходит рядом как второй Нико. Связь идёт напрямую между вами через Radmin VPN, отдельный сервер не нужен.\n\n📊О моде: \n• Платформа: Windows \n• Тип: Мод\n• Статус: Бета\n• Автор: Максим\n• Разработчик: Claude (Anthropic)",
+    "compatibility": "OneShot (Steam)",
+    "images": [
+      "assets/covers/453-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-11-26T18:16:37+03:00"
+  },
+  {
+    "id": 456,
+    "title": "TripleShot",
+    "category": "oneshot_mod",
+    "description": "Частенько в фандоме обсуждалось шуточное продолжение игры - TwoShot. Ага, хер вам, держите сразу TRIPLESHOT!!!",
+    "version": null,
+    "author": "vexar",
+    "developer": null,
+    "team": null,
+    "status": "Релиз",
+    "platforms": "Windows",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://drive.google.com/file/d/1u-vECtyaudRTGHDstTD9zerpY9Vw_ZZC/view?usp=sharing"
+      },
+      {
+        "type": "security_report",
+        "label": "VirusTotal№1",
+        "url": "https://www.virustotal.com/gui/file/59e4ba924425304e3e4c95f46472a146ef5a635110791f250681a83ab0fc1285/detection"
+      },
+      {
+        "type": "security_report",
+        "label": "VirusTotal№2",
+        "url": "https://www.virustotal.com/gui/file/1e06fcfdb653e21d1ce13c37612e2d851ef9b1b43ef5db5e0a2dbcef3ae19fb4/detection"
+      },
+      {
+        "type": "security_report",
+        "label": "Hybrid Analysis",
+        "url": "https://hybrid-analysis.com/sample/59e4ba924425304e3e4c95f46472a146ef5a635110791f250681a83ab0fc1285"
+      }
+    ],
+    "published_at": "2026-11-27T00:01:08+03:00",
+    "notes": [
+      "В сообщении 457 указано: мод нестабилен, возможны графические и орфографические ошибки, используются .bat файлы."
+    ],
+    "publication_details": "✨ TripleShot\n\nЧастенько в фандоме обсуждалось шуточное продолжение игры - TwoShot. Ага, хер вам, держите сразу TRIPLESHOT!!!\n\n📊 О моде: \n• Платформа: Windows\n• Тип: Мод \n• Статус: Релиз\n• Автор: vexar",
+    "compatibility": null,
+    "images": [
+      "assets/covers/456-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-11-27T00:01:08+03:00"
+  },
+  {
+    "id": 464,
+    "title": "The Universe Machine (MOD HUB)",
+    "category": "oneshot_mod",
+    "description": "Хаб-мод, который превращает рабочий стол OneShot: World Machine Edition в меню в духе 3DS: иконка выбранной игры висит на верхнем экране, сами игры сеткой внизу. Каждая игра — отдельный мод, запускается по отдельности, у каждой свой сейв.",
+    "version": "0.4.1",
+    "author": "MercyTrioLegion",
+    "developer": null,
+    "team": null,
+    "status": "Релиз (v0.4.1)",
+    "platforms": "Windows",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Deltarune",
+      "Mods"
+    ],
+    "links": [
+      {
+        "type": "security_report",
+        "label": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/file/6b594c82170ee4b605eb869fe8e2d51cc87e2785aab38d7d350d57657e9a05b9"
+      },
+      {
+        "type": "security_report",
+        "label": "Hybrid Analysis · Hybrid Analysis пометил как вредоносное.",
+        "url": "https://hybrid-analysis.com/sample/6b594c82170ee4b605eb869fe8e2d51cc87e2785aab38d7d350d57657e9a05b9"
+      },
+      {
+        "type": "project",
+        "label": "Низкое доверие к сайту.",
+        "url": "https://www.scamadviser.com/check-website/melty.gg"
+      }
+    ],
+    "published_at": "2026-12-05T18:47:43+03:00",
+    "publication_details": "✨ The Universe Machine (MOD HUB)\n\nХаб-мод, который превращает рабочий стол OneShot: World Machine Edition в меню в духе 3DS: иконка выбранной игры висит на верхнем экране, сами игры сеткой внизу. Каждая игра — отдельный мод, запускается по отдельности, у каждой свой сейв.\n\n📊 О проекте:\n• Платформа: Windows\n• Тип: Мод-хаб\n• Статус: Релиз (v0.4.1)\n• Автор: MercyTrioLegion\n• Требуется: Deltarune с 5-й главой, OneShot: World Machine Edition\n• Установка: через приложение Melty",
+    "compatibility": "OneShot: World Machine Edition",
+    "images": [
+      "assets/covers/464-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-12-05T18:47:43+03:00"
+  },
+  {
+    "id": 475,
+    "title": "ONETALE:ACEDIA",
+    "category": "fan_game",
+    "description": "ONETALE:ACEDIA - это фан игра по Undertale, где мы играем за Нико из OneShot, которую игрок раз за разом заставляет проходить путь Геноцида. Чтобы положить этому конец, Мировая Машина решает вмешаться в ход истории и помочь Сансу и другим монстрам остановить игрока.",
+    "version": null,
+    "author": "Quasar_8889",
+    "developer": null,
+    "team": null,
+    "status": "В разработке (Доступна первая глава)",
+    "platforms": "Windows",
+    "language": null,
+    "engine": null,
+    "tags": [
+      "OneShot",
+      "Games"
+    ],
+    "links": [
+      {
+        "type": "project",
+        "label": "Страница проекта",
+        "url": "https://gamejolt.com/games/ONETALE-ACEDIA/1056335"
+      },
+      {
+        "type": "mirror",
+        "label": "Зеркало",
+        "url": "https://drive.google.com/file/d/12xgjulv1a_N8mtk_tn0tnadEA8Ins2zC/view?usp=sharing"
+      }
+    ],
+    "published_at": "2026-12-29T09:39:24+03:00",
+    "publication_details": "✨ ONETALE:ACEDIA\n\nONETALE:ACEDIA - это фан игра по Undertale, где мы играем за Нико из OneShot, которую игрок раз за разом заставляет проходить путь Геноцида. Чтобы положить этому конец, Мировая Машина решает вмешаться в ход истории и помочь Сансу и другим монстрам остановить игрока.\n\n📊О игре: \n• Платформа: Windows\n• Тип: Фанатская игра\n• Статус: В разработке (Доступна первая глава)\n• Автор: Quasar_8889",
+    "compatibility": null,
+    "images": [
+      "assets/covers/475-1.jpg"
+    ],
+    "updates": [],
+    "updated_at": "2026-12-29T09:39:24+03:00"
+  }
+]

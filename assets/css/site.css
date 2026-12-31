@@ -1,6 +1,6 @@
 @font-face {
   font-family: Manrope;
-  src: url("manrope-cyrillic.woff2") format("woff2");
+  src: url("../fonts/manrope-cyrillic.woff2") format("woff2");
   font-style: normal;
   font-weight: 400 600;
   font-display: swap;
@@ -8,7 +8,7 @@
 }
 @font-face {
   font-family: Manrope;
-  src: url("manrope-latin.woff2") format("woff2");
+  src: url("../fonts/manrope-latin.woff2") format("woff2");
   font-style: normal;
   font-weight: 400 600;
   font-display: swap;
@@ -227,3 +227,6 @@ kbd { font: 600 12px/1.5 Manrope, sans-serif; padding: 3px 8px; border: 1px soli
 footer { justify-content: center; padding-block: 20px 28px }
 footer p { font-size: 13px; letter-spacing: .01em }
 
+
+.hub-link { display: flex; width: min(100%, 280px); margin-top: 8px; padding-inline: 12px; border: 1px solid #444; }
+.hub-link span { margin-left: auto; }
